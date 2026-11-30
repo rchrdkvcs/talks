@@ -8,7 +8,16 @@ const slug = basename(cwd)
 const base = talkPublicBase(slug)
 const out = talkBuildOutput(slug)
 
-await x('pnpm', ['exec', 'slidev', 'build', '--base', base, '--out', out, ...process.argv.slice(2)], {
+await x('pnpm', [
+  'exec',
+  'slidev',
+  'build',
+  '--base',
+  base,
+  '--out',
+  out,
+  ...process.argv.slice(2),
+], {
   nodeOptions: {
     cwd,
     stdio: 'inherit',

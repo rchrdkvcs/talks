@@ -112,7 +112,9 @@ function catalogMarkdown(items: CatalogTalk[]) {
 }
 
 export async function generateCatalog(talks: Talk[], publicOnly: boolean) {
-  const selectedTalks = publicOnly ? selectPublicTalks(talks) : talks
+  const selectedTalks = publicOnly
+    ? selectPublicTalks(talks)
+    : talks
   const items = catalogData(selectedTalks)
 
   await fs.mkdir(catalogDir, { recursive: true })
@@ -124,8 +126,12 @@ export async function generateCatalog(talks: Talk[], publicOnly: boolean) {
 
 export async function generateWebIndex(talks: Talk[]) {
   const data = catalogData(talks)
-  const tags = [...new Set(data.flatMap(talk => talk.tags))].sort((a, b) => a.localeCompare(b))
-  const languages = [...new Set(data.map(talk => talk.lang))].sort((a, b) => a.localeCompare(b))
+  const tags = [
+    ...new Set(data.flatMap(talk => talk.tags)),
+  ].sort((a, b) => a.localeCompare(b))
+  const languages = [
+    ...new Set(data.map(talk => talk.lang)),
+  ].sort((a, b) => a.localeCompare(b))
 
   await fs.mkdir(distDir, { recursive: true })
   await fs.writeFile(resolve(distDir, 'index.html'), `<!doctype html>
@@ -215,7 +221,9 @@ export async function generateWebIndex(talks: Talk[]) {
           </a>
           <div class="library-details">
             <div>
-              <div class="talk-meta">${talk.date}${talk.event ? ` · ${talk.event}` : ''}</div>
+              <div class="talk-meta">${talk.date}${talk.event
+                ? ` · ${talk.event}`
+                : ''}</div>
               <p class="talk-description">${talk.description}</p>
               <div class="talk-links">
                 <a href="${talk.links.slides}">Voir</a>

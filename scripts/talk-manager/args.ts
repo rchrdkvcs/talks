@@ -31,11 +31,21 @@ export function parseCommandArgs(args: string[]): CommandOptions & { positional:
 
   return {
     positional: parsed.positionals,
-    slug: typeof parsed.values.slug === 'string' ? parsed.values.slug : parsed.positionals[0],
-    title: typeof parsed.values.title === 'string' ? parsed.values.title : undefined,
-    event: typeof parsed.values.event === 'string' ? parsed.values.event : undefined,
-    date: typeof parsed.values.date === 'string' ? parsed.values.date : undefined,
-    lang: typeof parsed.values.lang === 'string' ? parsed.values.lang : undefined,
+    slug: typeof parsed.values.slug === 'string'
+      ? parsed.values.slug
+      : parsed.positionals[0],
+    title: typeof parsed.values.title === 'string'
+      ? parsed.values.title
+      : undefined,
+    event: typeof parsed.values.event === 'string'
+      ? parsed.values.event
+      : undefined,
+    date: typeof parsed.values.date === 'string'
+      ? parsed.values.date
+      : undefined,
+    lang: typeof parsed.values.lang === 'string'
+      ? parsed.values.lang
+      : undefined,
     status,
     template,
     yes: Boolean(parsed.values.yes),

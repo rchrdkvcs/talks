@@ -45,7 +45,12 @@ export interface CommandOptions {
 
 export const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 export const statuses: TalkStatus[] = ['draft', 'ready', 'archived']
-export const templates: TalkTemplate[] = ['minimal', 'conference', 'workshop', 'internal']
+export const templates: TalkTemplate[] = [
+  'minimal',
+  'conference',
+  'workshop',
+  'internal',
+]
 
 export function slugify(value: string) {
   return value

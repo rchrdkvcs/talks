@@ -1,18 +1,19 @@
+minimumReleaseAgeExcludePrune: true
+
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1'
+  - undici-types@6.21.0
+
 shellEmulator: true
 
 packages:
   - 'talks/*'
 
-onlyBuiltDependencies:
-  - esbuild
-  - playwright-chromium
-
 allowBuilds:
   esbuild: true
   playwright-chromium: true
 
-minimumReleaseAgeExclude:
-  - '@slidev/cli@52.17.0'
-  - '@slidev/client@52.17.0'
-  - '@slidev/parser@52.17.0'
-  - '@slidev/types@52.17.0'
+onlyBuiltDependencies:
+  - esbuild
+  - playwright-chromium

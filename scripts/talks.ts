@@ -83,6 +83,8 @@ try {
   await main()
 }
 catch (error) {
-  console.error(error instanceof Error ? `${error.name}: ${error.message}` : error)
+  console.error(error instanceof Error
+    ? `${error.name}: ${error.message}`
+    : error)
   process.exitCode = 1
 }

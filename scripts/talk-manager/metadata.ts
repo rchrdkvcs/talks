@@ -45,7 +45,10 @@ function stringRecord(value: unknown) {
   return Object.fromEntries(
     Object.entries(value)
       .filter(([, item]) => item !== undefined && item !== null && String(item).trim())
-      .map(([key, item]) => [key, String(item)]),
+      .map(([key, item]) => [
+        key,
+        String(item),
+      ]),
   )
 }
 
@@ -79,7 +82,12 @@ export async function discoverTalks(): Promise<Talk[]> {
     const markdown = await fs.readFile(slidesPath, 'utf-8')
     const metadata = metadataFromFrontmatter(readFrontmatter(markdown))
 
-    return { slug, dir: talkDir(slug), slidesPath, metadata }
+    return {
+      slug,
+      dir: talkDir(slug),
+      slidesPath,
+      metadata,
+    }
   }))
 
   return talks.sort(compareTalks)
@@ -91,7 +99,14 @@ export function validateTalks(talks: Talk[]) {
 
   for (const talk of talks) {
     const metadata = talk.metadata
-    const required: Array<keyof TalkMetadata> = ['title', 'slug', 'date', 'lang', 'description', 'status']
+    const required: Array<keyof TalkMetadata> = [
+      'title',
+      'slug',
+      'date',
+      'lang',
+      'description',
+      'status',
+    ]
 
     for (const field of required) {
       const value = metadata[field]
@@ -110,8 +125,12 @@ export function validateTalks(talks: Talk[]) {
     if (!statuses.includes(metadata.status as TalkStatus))
       errors.push({ talk: talk.slug, field: 'status', message: `must be one of ${statuses.join(', ')}` })
 
-    if (metadata.slug)
-      slugs.set(metadata.slug, [...(slugs.get(metadata.slug) || []), talk.slug])
+    if (metadata.slug) {
+      slugs.set(metadata.slug, [
+        ...(slugs.get(metadata.slug) || []),
+        talk.slug,
+      ])
+    }
   }
 
   for (const [slug, duplicates] of slugs) {

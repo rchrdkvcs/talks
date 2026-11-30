@@ -25,7 +25,9 @@ const opacity = computed(() => {
   if (frontmatter.value.glowOpacity !== undefined)
     return +frontmatter.value.glowOpacity
 
-  return featuredLayouts.has(frontmatter.value.layout) ? 0.36 : 0.22
+  return featuredLayouts.has(frontmatter.value.layout)
+    ? 0.36
+    : 0.22
 })
 const hue = computed(() => +(frontmatter.value.glowHue || 0))
 const seed = computed(() => (frontmatter.value.glowSeed === 'false' || frontmatter.value.glowSeed === false)
@@ -38,7 +40,10 @@ const disturb = 0.3
 const disturbChance = 0.3
 
 function intersection(a: Range, b: Range): Range {
-  return [Math.max(a[0], b[0]), Math.min(a[1], b[1])]
+  return [
+    Math.max(a[0], b[0]),
+    Math.min(a[1], b[1]),
+  ]
 }
 
 function distributionToLimits(value: Distribution) {
@@ -86,7 +91,9 @@ function usePoly(number = 16) {
     const randomBetween = ([a, b]: Range) => rng() * (b - a) + a
     const applyOverflow = (random: number) => {
       const value = random * (1 + overflow * 2) - overflow
-      return rng() < disturbChance ? value + (rng() - 0.5) * disturb : value
+      return rng() < disturbChance
+        ? value + (rng() - 0.5) * disturb
+        : value
     }
 
     return Array.from({ length: number }, () => [
