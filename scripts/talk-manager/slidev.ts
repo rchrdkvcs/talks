@@ -10,11 +10,19 @@ let browserSetup: Promise<Record<string, string>> | undefined
 async function prepareCloudflareBrowser() {
   const prefix = resolve(root, 'node_modules', '.cache', 'pdf-browser')
   console.log('Preparing Chromium libraries without root privileges')
-  await execa('bash', [resolve(root, 'scripts/prepare-chromium.sh'), prefix], {
+  await execa('bash', [
+    resolve(root, 'scripts/prepare-chromium.sh'),
+    prefix,
+  ], {
     cwd: root,
     stdio: 'inherit',
   })
-  await execa('pnpm', ['exec', 'playwright', 'install', 'chromium'], {
+  await execa('pnpm', [
+    'exec',
+    'playwright',
+    'install',
+    'chromium',
+  ], {
     cwd: root,
     stdio: 'inherit',
   })
@@ -62,7 +70,14 @@ export async function exportTalk(talk: Talk) {
   const output = talkPdfPath(talk.slug)
   await fs.mkdir(dirname(output), { recursive: true })
   console.log(`Exporting ${talk.slug} to ${output}`)
-  await execa('pnpm', ['exec', 'slidev', 'export', '--per-slide', '--output', output], {
+  await execa('pnpm', [
+    'exec',
+    'slidev',
+    'export',
+    '--per-slide',
+    '--output',
+    output,
+  ], {
     cwd: talk.dir,
     env: browserEnv,
     stdio: 'inherit',

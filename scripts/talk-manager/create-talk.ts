@@ -62,7 +62,9 @@ export async function createTalk(args: string[]) {
   const slug = slugify(initialSlug || answers.slug || title)
   const template = initialTemplate || answers.template || 'minimal'
   const event = initialEvent || answers.event || ''
-  const dateValue = initialDate || (answers.date instanceof Date ? answers.date.toISOString().slice(0, 10) : '')
+  const dateValue = initialDate || (answers.date instanceof Date
+    ? answers.date.toISOString().slice(0, 10)
+    : '')
   const lang = initialLang || answers.lang || 'fr'
 
   if (!title)
@@ -86,7 +88,12 @@ export async function createTalk(args: string[]) {
   if (existsSync(target))
     throw new Error(`Talk already exists: ${slug}`)
 
-  const talk = { slug, dir: target, slidesPath: talkSlidesPath(slug), metadata }
+  const talk = {
+    slug,
+    dir: target,
+    slidesPath: talkSlidesPath(slug),
+    metadata,
+  }
   const validationErrors = validateTalks([talk])
   if (validationErrors.length)
     throw validationFailure(validationErrors)
