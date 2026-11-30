@@ -255,6 +255,8 @@ importers:
         specifier: ^2.9.1
         version: 2.9.1
 
+  talks/cliprr: {}
+
   talks/example-talk: {}
 
   talks/fyc: {}
