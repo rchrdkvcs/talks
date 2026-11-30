@@ -15,3 +15,12 @@ Le langage retenu :
 - **Polices** — `fonts: { sans: DM Sans, serif: Bodoni Moda }` dans le frontmatter Slidev de chaque talk.
 
 Les pièces réutilisables vivent dans `shared/style.css` (`.chip`, `.module-word`, typographie des titres) ; les gabarits du Talk Manager (`scripts/talk-manager/templates.ts`) génèrent les nouveaux talks à partir de ces patterns, et `example-talk` les démontre. Le talk `fyc` est la première application complète.
+
+## Révision : papier et texture ASCII
+
+Les lueurs en dégradé bleu/corail donnaient un ton trop « électrique ». L'identité passe à un rendu papier, toujours en thème clair :
+
+- **Fond papier** — crème chaud, grain fractal en SVG et vignette légère (`shared/style.css`), à la place du dégradé bleu/violet.
+- **Encres sourdes** — `shared/uno.config.ts` remappe les teintes d'accent (`blue/lime/amber/purple/rose/sky-600`, etc.) vers des encres d'impression ; chaque talk le réexporte depuis son propre `uno.config.ts`. Les sources des slides ne changent pas.
+- **Texture ASCII animée** — `SharedAsciiBackground.vue` remplace `SharedGlowBackground.vue` : un champ de galets (bruit de Worley, éclairés depuis le haut à gauche) dessiné en caractères ` .:-=+*#%@` sur canvas, avec un léger scintillement et un fondu entre slides. Le frontmatter `glow` garde son sens (où se regroupe la texture, désormais collée aux bords) ; `glowOpacity` règle l'intensité, `glow: false` ou `ascii: false` la retire. Animation coupée en export et avec `prefers-reduced-motion`.
+

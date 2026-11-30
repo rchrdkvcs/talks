@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import SharedGlowBackground from '../../shared/components/SharedGlowBackground.vue'
+import SharedAsciiBackground from '../../shared/components/SharedAsciiBackground.vue'
 </script>
 
 <template>
-  <SharedGlowBackground />
+  <SharedAsciiBackground />
 </template>

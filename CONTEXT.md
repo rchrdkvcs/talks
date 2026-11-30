@@ -13,7 +13,7 @@ The reusable identity, layouts, and presentation conventions shared across Talks
 _Avoid_: Global talk content, shared talk-specific components
 
 **Presentation Identity**:
-The visual and interaction style shared by Talks: one idea per slide, opacity-based text hierarchy, progressive reveals, icon-led grids, translucent chips, and serif section dividers on a light background with subtle animated glows (see docs/adr/0003).
+The visual and interaction style shared by Talks: one idea per slide, opacity-based text hierarchy, progressive reveals, icon-led grids, translucent chips, and serif section dividers on a light paper background with an animated ASCII stone texture (see docs/adr/0003).
 _Avoid_: Upstream personal branding, content-specific decoration, boxed card layouts
 
 **Talk Slug**:

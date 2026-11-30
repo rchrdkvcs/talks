@@ -204,12 +204,17 @@ export function packageJsonFor(slug: string) {
 
 export function globalBottomVue() {
   return `<script setup lang="ts">
-import SharedGlowBackground from '../../shared/components/SharedGlowBackground.vue'
+import SharedAsciiBackground from '../../shared/components/SharedAsciiBackground.vue'
 </script>
 
 <template>
-  <SharedGlowBackground />
+  <SharedAsciiBackground />
 </template>
+`
+}
+
+export function unoConfigTs() {
+  return `export { default } from '../../shared/uno.config'
 `
 }
 
