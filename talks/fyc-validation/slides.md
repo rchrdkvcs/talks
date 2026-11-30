@@ -211,7 +211,7 @@ class: text-center
   <div class="chip" v-click="4"><div i-ph-cloud-check-duotone text-purple-600 /> Cloud managé</div>
 </div>
 
-<div op50 text-lg mt-10 v-click>
+<div op50 text-lg mt-10 v-click="5">
 Pas de théorie hors sol : les limites de chaque étape motivent la suivante.
 </div>
 

@@ -71,28 +71,28 @@ glow: top
 </div>
 
 <div grid="~ cols-2 gap-x-16 gap-y-7" mt-13 text-lg>
-  <div flex="~ gap-3 items-start" v-click>
+  <div flex="~ gap-3 items-start" v-click="2">
     <div i-ph-sign-in-duotone text-blue-600 text-2xl flex-none />
     <div>
       <div font-mono text-base>MailController</div>
       <div op50 text-base mt-1>routes, sécurité, formulaires et réponses HTTP</div>
     </div>
   </div>
-  <div flex="~ gap-3 items-start" v-click>
+  <div flex="~ gap-3 items-start" v-click="3">
     <div i-ph-paper-plane-tilt-duotone text-amber-600 text-2xl flex-none />
     <div>
       <div font-mono text-base>MailSender</div>
       <div op50 text-base mt-1>validation, création du message et notification</div>
     </div>
   </div>
-  <div flex="~ gap-3 items-start" v-click>
+  <div flex="~ gap-3 items-start" v-click="3">
     <div i-ph-tray-duotone text-lime-600 text-2xl flex-none />
     <div>
       <div font-mono text-base>MailboxView</div>
       <div op50 text-base mt-1>lecture paginée des différentes boîtes</div>
     </div>
   </div>
-  <div flex="~ gap-3 items-start" v-click>
+  <div flex="~ gap-3 items-start" v-click="3">
     <div i-ph-folders-duotone text-purple-600 text-2xl flex-none />
     <div>
       <div font-mono text-base>MailboxOrganizer</div>
@@ -102,15 +102,21 @@ glow: top
 </div>
 
 <!--
-Le contrôleur est limité à la couche HTTP : il reçoit la requête, applique les
+Le trajet d'une requête, couche par couche.
+
+[click] Tout part d'une route Symfony.
+
+[click] Le contrôleur est limité à la couche HTTP : il reçoit la requête, applique les
 contraintes de sécurité, traite le formulaire et construit la réponse.
 
-La logique est répartie dans des services dédiés. MailSender gère l'envoi,
+[click] La logique est répartie dans des services dédiés. MailSender gère l'envoi,
 MailboxView construit une page de boîte mail et MailboxOrganizer modifie le
 rangement d'une copie.
 
-Les repositories isolent les requêtes Doctrine. Twig reçoit ensuite des objets
-de vue déjà préparés, au lieu de porter des règles métier.
+[click] Les repositories isolent les requêtes Doctrine.
+
+[click] Twig reçoit ensuite des objets de vue déjà préparés, au lieu de porter des
+règles métier.
 -->
 
 ---
@@ -169,7 +175,7 @@ fils de discussion. Il porte également l'état de la copie émise.
 Chaque MailRecipient représente la copie reçue par un utilisateur, avec son type
 To, Cc ou Cci, son état de lecture et son propre rangement.
 
-Cette séparation permet d'archiver ou de marquer une copie sans modifier celles
+[click] Cette séparation permet d'archiver ou de marquer une copie sans modifier celles
 des autres destinataires. Elle permet aussi d'appliquer la visibilité des Cci
 côté PHP avant le rendu.
 -->
@@ -188,13 +194,13 @@ glow: right
     <h2 text-3xl m0>Twig produit la réponse HTML</h2>
   </div>
   <div mt-7 flex="~ gap-3 items-center justify-center" text-lg>
-    <div class="chip" v-click><div i-ph-database-duotone text-blue-600 /> MailboxPage</div>
-    <div i-ph-arrow-right-duotone op30 v-click />
-    <div class="chip" v-click><div i-ph-layout-duotone text-lime-600 /> layout + fragments</div>
-    <div i-ph-arrow-right-duotone op30 v-click />
-    <div class="chip" v-click><div i-ph-browser-duotone text-purple-600 /> HTML</div>
+    <div class="chip" v-click="1"><div i-ph-database-duotone text-blue-600 /> MailboxPage</div>
+    <div i-ph-arrow-right-duotone op30 v-click="2" />
+    <div class="chip" v-click="2"><div i-ph-layout-duotone text-lime-600 /> layout + fragments</div>
+    <div i-ph-arrow-right-duotone op30 v-click="3" />
+    <div class="chip" v-click="3"><div i-ph-browser-duotone text-purple-600 /> HTML</div>
   </div>
-  <div op50 text-base text-center mt-6 v-click>
+  <div op50 text-base text-center mt-6 v-click="4">
     Les composants Twig mutualisent les boutons, avatars, champs et badges.
   </div>
 </div>
@@ -205,15 +211,15 @@ glow: right
     <h2 text-3xl m0>Mercure transporte uniquement l’événement</h2>
   </div>
   <div mt-7 flex="~ gap-3 items-center justify-center" text-lg>
-    <div class="chip" v-click><div i-ph-paper-plane-tilt-duotone text-blue-600 /> MailNotifier</div>
-    <div i-ph-arrow-right-duotone op30 v-click />
-    <div class="chip" v-click><div i-ph-broadcast-duotone text-purple-600 /> topic privé</div>
-    <div i-ph-arrow-right-duotone op30 v-click />
-    <div class="chip" v-click><div i-ph-lightning-duotone text-amber-600 /> EventSource</div>
-    <div i-ph-arrow-right-duotone op30 v-click />
-    <div class="chip" v-click><div i-ph-bell-ringing-duotone text-lime-600 /> Stimulus</div>
+    <div class="chip" v-click="5"><div i-ph-paper-plane-tilt-duotone text-blue-600 /> MailNotifier</div>
+    <div i-ph-arrow-right-duotone op30 v-click="6" />
+    <div class="chip" v-click="6"><div i-ph-broadcast-duotone text-purple-600 /> topic privé</div>
+    <div i-ph-arrow-right-duotone op30 v-click="7" />
+    <div class="chip" v-click="7"><div i-ph-lightning-duotone text-amber-600 /> EventSource</div>
+    <div i-ph-arrow-right-duotone op30 v-click="8" />
+    <div class="chip" v-click="8"><div i-ph-bell-ringing-duotone text-lime-600 /> Stimulus</div>
   </div>
-  <div op50 text-base text-center mt-6 v-click>
+  <div op50 text-base text-center mt-6 v-click="9">
     En cas de panne du hub, l’envoi reste valide ; l’erreur est journalisée.
   </div>
 </div>
@@ -222,14 +228,23 @@ glow: right
 <!--
 Le rendu et le temps réel sont deux flux distincts.
 
-Pour une requête classique, MailboxView produit une MailboxPage uniforme. Twig
-compose le layout, les fragments et les composants pour générer la réponse HTML.
+[click] Pour une requête classique, MailboxView produit une MailboxPage uniforme.
 
-Lors d'un envoi, MailNotifier publie un événement sur le topic privé du
-destinataire. Le navigateur maintient une connexion EventSource vers Mercure.
-Un contrôleur Stimulus affiche le toast et met à jour la boîte ouverte.
+[click] Twig compose le layout et les fragments
 
-Mercure n'est pas dans la transaction principale : si le hub est indisponible,
+[click] pour générer la réponse HTML.
+
+[click] Les composants Twig mutualisent les boutons, avatars, champs et badges.
+
+[click] Lors d'un envoi, MailNotifier publie un événement
+
+[click] sur le topic privé du destinataire.
+
+[click] Le navigateur maintient une connexion EventSource vers Mercure.
+
+[click] Un contrôleur Stimulus affiche le toast et met à jour la boîte ouverte.
+
+[click] Mercure n'est pas dans la transaction principale : si le hub est indisponible,
 le message reste enregistré et l'échec de notification est journalisé.
 -->
 
@@ -253,16 +268,22 @@ class: text-center
   <div class="chip" p3 v-click="4"><div i-ph-broadcast-duotone text-purple-600 /> notification Mercure</div>
 </div>
 
-<div op50 text-lg mt-11 v-click>
+<div op50 text-lg mt-11 v-click="5">
 Deux sessions navigateur · un envoi · aucune actualisation
 </div>
 
 <!--
 Je passe maintenant à la démonstration.
 
-Je vais ouvrir deux sessions avec Alice et Bob, envoyer un message avec plusieurs
-types de destinataires, puis vérifier la réception et la notification Mercure
-sans actualiser la page.
+[click] Je vais ouvrir une session avec Alice,
+
+[click] envoyer un message avec plusieurs types de destinataires : À, Cc et Cci,
+
+[click] vérifier la réception côté Bob,
+
+[click] et la notification Mercure
+
+[click] dans deux sessions navigateur, sans actualiser la page.
 
 Je pourrai ensuite montrer l'archivage privé d'une copie et la visibilité des Cci.
 -->
