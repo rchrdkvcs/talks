@@ -168,7 +168,7 @@ glow: bottom
 
 <div grid="~ cols-[1fr_min-content_1fr] gap-8 items-center" mt-6>
 
-<div flex="~ gap-8 items-center">
+<div flex="~ gap-8 items-center" v-click="1">
   <div class="phone">
     <div class="feed">
       <div class="post post-a"><div i-ph-play-fill text-white text-3xl op80 /></div>
@@ -180,7 +180,7 @@ glow: bottom
     </div>
     <div class="hint"><div i-ph-caret-double-up-bold /></div>
   </div>
-  <div v-click="1">
+  <div>
     <div flex="~ gap-2 items-center" text-xl><div i-logos-tiktok-icon /> TikTok</div>
     <div op50 text-base mt-3>une vidéo plein écran,<br>la suivante d’un geste vertical</div>
   </div>
@@ -188,7 +188,7 @@ glow: bottom
 
 <div text-5xl op30 v-click="2">×</div>
 
-<div flex="~ gap-8 items-center">
+<div flex="~ gap-8 items-center" v-click="2">
   <div class="phone phone-light">
     <div class="deck">
       <div class="card card-back" />
@@ -202,7 +202,7 @@ glow: bottom
       <div class="btn btn-yes"><div i-ph-heart-fill /></div>
     </div>
   </div>
-  <div v-click="2">
+  <div>
     <div flex="~ gap-2 items-center" text-xl><div i-ph-heart-duotone text-rose-600 /> Tinder</div>
     <div op50 text-base mt-3 whitespace-nowrap>à droite : j’aime<br>à gauche : j’aime pas</div>
   </div>
