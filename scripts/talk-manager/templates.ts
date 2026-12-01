@@ -37,7 +37,7 @@ export function frontmatterFor(metadata: TalkMetadata, template: TalkTemplate) {
   }).replace(/\n([a-z][\w-]*): \n/g, '\n$1:\n')
 }
 
-// Presentation Identity — les blocs générés suivent le design language
+// Presentation Identity : les blocs générés suivent le design language
 // documenté dans docs/adr/0003 : une idée par slide, hiérarchie par
 // opacité, révélations v-click, grilles icône → flèche → description,
 // chips translucides et séparateurs serif.

@@ -36,7 +36,7 @@ glow: right
     <span>DNS</span>
   </div>
   <div i-ph-arrow-right-duotone op50 v-click />
-  <div text-lg op75 v-after>les « pages jaunes » du web — enregistrements <code>A</code>, <code>AAAA</code>, <code>CNAME</code></div>
+  <div text-lg op75 v-after>les « pages jaunes » du web : enregistrements <code>A</code>, <code>AAAA</code>, <code>CNAME</code></div>
 
   <div flex="~ gap-2 items-center" text-purple-600 v-click>
     <div i-ph-flask-duotone text-2xl />
@@ -115,7 +115,7 @@ glow: left
     <span>Bare metal</span>
   </div>
   <div i-ph-arrow-right-duotone op50 v-click />
-  <div text-lg op75 v-after>contrôle total, aucune interférence — mais rigidité physique</div>
+  <div text-lg op75 v-after>contrôle total, aucune interférence, mais rigidité physique</div>
 
   <div flex="~ gap-2 items-center" text-lime-600 v-click>
     <div i-ph-squares-four-duotone text-2xl />
@@ -159,7 +159,7 @@ glow: bottom
     <div i-ph-stack-duotone text-lime-600 text-2xl flex-none mt1 />
     <div>
       <div>Docker Compose</div>
-      <div op50 text-base mt1>la stack complète — app + DB — en une commande</div>
+      <div op50 text-base mt1>la stack complète (app + DB) en une commande</div>
     </div>
   </div>
 </div>
@@ -213,7 +213,7 @@ Un seul serveur,<br>un seul <span text-rose-600>point de défaillance</span>
 </div>
 
 <div op50 text-lg mt-10 v-click>
-Première réponse : <b>Docker Swarm</b> — réplicas, contraintes de ressources,<br>cluster multi-serveurs léger. Le « grand frère » de Compose.
+Première réponse : <b>Docker Swarm</b>. Réplicas, contraintes de ressources,<br>cluster multi-serveurs léger. Le « grand frère » de Compose.
 </div>
 
 ---
@@ -226,15 +226,15 @@ glow: right
 
 <div p14>
   <h2 text-3xl mb-2 flex="~ gap-3 items-center"><div i-logos-kubernetes text-2xl /> Kubernetes <span op50 text-xl>K8s / K3s</span></h2>
-  <div text-xl text-amber-600 v-click="1">le standard du marché — pas seulement pour les géants de la tech</div>
+  <div text-xl text-amber-600 v-click="1">le standard du marché : pas seulement pour les géants de la tech</div>
   <div mt-5 op75 text-lg v-click="2">
-    <b>Control Plane</b> — le cerveau : décision, quorum, isolation géographique
+    <b>Control Plane</b> : le cerveau (décision, quorum, isolation géographique)
   </div>
 </div>
 
 <div p14 border="t gray-400/20">
   <div op75 text-lg v-click="3">
-    <b>Workers</b> — les bras : exécution des applications
+    <b>Workers</b> : les bras (exécution des applications)
   </div>
   <div v-click="4" mt-6 flex="~ gap-2 wrap" text-base>
     <div class="chip"><div i-ph-cube-duotone text-blue-600 /> Pod <span op50>· la plus petite unité</span></div>
@@ -281,7 +281,7 @@ glow: right
   </div>
   <div flex="~ gap-3 items-start" v-click>
     <div i-ph-cloud-arrow-up-duotone text-purple-600 text-2xl flex-none mt1 />
-    <div>Object Storage<div op50 text-base mt1>S3, R2 — fichiers et sauvegardes</div></div>
+    <div>Object Storage<div op50 text-base mt1>S3, R2 : fichiers et sauvegardes</div></div>
   </div>
 </div>
 
@@ -317,7 +317,7 @@ glow: top
     <span>PVC</span>
   </div>
   <div i-ph-arrow-right-duotone op50 v-click />
-  <div text-lg op75 v-after>Kubernetes demande un disque au provider et le rattache au bon worker — même si l'app se déplace</div>
+  <div text-lg op75 v-after>Kubernetes demande un disque au provider et le rattache au bon worker, même si l'app se déplace</div>
 
   <div flex="~ gap-2 items-center" text-lime-600 v-click>
     <div i-ph-chart-line-up-duotone text-2xl />
@@ -331,7 +331,7 @@ glow: top
     <span>Opérateurs</span>
   </div>
   <div i-ph-arrow-right-duotone op50 v-click />
-  <div text-lg op75 v-after>CloudNativePG : bascule master/replica &lt; 10 s, sauvegardes à chaud vers S3 — un DBA automatisé</div>
+  <div text-lg op75 v-after>CloudNativePG : bascule master/replica &lt; 10 s, sauvegardes à chaud vers S3, un DBA automatisé</div>
 </div>
 
 <div op50 text-lg v-click>L'alternative : Database-as-a-Service managée vs auto-hébergement opéré.</div>
@@ -358,13 +358,13 @@ glow: left
 <div p14>
   <h2 text-3xl mb-2 flex="~ gap-3 items-center"><div i-logos-terraform-icon text-2xl /> Terraform / OpenTofu</h2>
   <div text-xl text-purple-600 v-click="1">provisionner les ressources physiques</div>
-  <div mt-3 op75 text-lg v-click="2">instances, réseaux, load balancers — l'existence des choses</div>
+  <div mt-3 op75 text-lg v-click="2">instances, réseaux, load balancers : l'existence des choses</div>
 </div>
 
 <div p14 border="t gray-400/20">
   <h2 text-3xl mb-2 flex="~ gap-3 items-center"><div i-logos-ansible text-2xl /> Ansible</h2>
   <div text-xl text-rose-600 v-click="3">configurer l'intérieur de l'OS</div>
-  <div mt-3 op75 text-lg v-click="4">paquets, fichiers, services — via SSH, l'état des choses</div>
+  <div mt-3 op75 text-lg v-click="4">paquets, fichiers, services : via SSH, l'état des choses</div>
 </div>
 </div>
 
@@ -372,9 +372,9 @@ glow: left
 glow: bottom
 ---
 
-# Kustomize — un code, des environnements
+# Kustomize : un code, des environnements
 
-<div op50 text-lg mt-2>Une base commune, des couches d'ajustement (<i>overlays</i>) — sans dupliquer une ligne.</div>
+<div op50 text-lg mt-2>Une base commune, des couches d'ajustement (<i>overlays</i>), sans dupliquer une ligne.</div>
 
 <div mt-10 flex="~ gap-10 items-center justify-center" text-xl>
   <div flex="~ col gap-2 items-center" v-click>

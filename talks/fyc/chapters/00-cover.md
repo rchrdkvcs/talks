@@ -3,7 +3,7 @@
 # Ingénierie des Infrastructures<br>Web & Cloud
 
 <div op50 text-xl mt-4>
-Du navigateur au cloud — comprendre, déployer, automatiser.
+Du navigateur au cloud : comprendre, déployer, automatiser.
 </div>
 
 <div mt-10 flex="~ gap-2 wrap">

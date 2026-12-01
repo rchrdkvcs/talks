@@ -129,7 +129,7 @@ glow: bottom
 <div p14>
   <h2 text-3xl mb-2>Centrée outil</h2>
   <div text-xl text-rose-600 v-click="1">une liste de fonctionnalités</div>
-  <div mt-3 op75 text-lg v-click="2">beaucoup de détail, peu de hiérarchie — difficile à retenir</div>
+  <div mt-3 op75 text-lg v-click="2">beaucoup de détail, peu de hiérarchie : difficile à retenir</div>
 </div>
 
 <div p14 border="t gray-400/20">

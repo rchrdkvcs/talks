@@ -1,6 +1,6 @@
 ---
 theme: default
-title: Losyma — architecture d’un webmail Symfony
+title: "Losyma : architecture d’un webmail Symfony"
 slug: losyma
 event: Framework Symfony · ESGI 4
 date: 2026-07-29

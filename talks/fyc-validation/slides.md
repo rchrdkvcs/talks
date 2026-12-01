@@ -1,6 +1,6 @@
 ---
 theme: default
-title: Ingénierie des Infrastructures Web & Cloud — Validation du sujet
+title: "Ingénierie des Infrastructures Web & Cloud : Validation du sujet"
 slug: fyc-validation
 event: FYC
 date: 2026-07-10
@@ -31,7 +31,7 @@ glowSeed: fyc-validation
 # Ingénierie des Infrastructures<br>Web & Cloud
 
 <div op50 text-xl mt-4>
-Du navigateur au cloud — comprendre, déployer, automatiser.
+Du navigateur au cloud : comprendre, déployer, automatiser.
 </div>
 
 <div mt-10 flex="~ gap-2 wrap">
@@ -45,7 +45,7 @@ Du navigateur au cloud — comprendre, déployer, automatiser.
 <!--
 Bonjour. Je viens vous présenter un sujet de formation : « Ingénierie des Infrastructures Web & Cloud ».
 
-L'idée en une phrase : suivre une application web du navigateur jusqu'au cloud — d'abord comprendre ce qui se passe, puis déployer, puis automatiser.
+L'idée en une phrase : suivre une application web du navigateur jusqu'au cloud, d'abord comprendre ce qui se passe, puis déployer, puis automatiser.
 
 Les mots-clés en bas donnent le périmètre : DNS, Docker, Kubernetes, cloud public et GitOps. L'objectif aujourd'hui n'est pas de rentrer dans le contenu, mais de valider le sujet, le problème qu'il adresse et son découpage.
 -->
@@ -67,7 +67,7 @@ Une application ne vit pas seule dans un git repo :<br>elle dépend de couches q
 </div>
 
 <!--
-Le point de départ, c'est un constat simple : les cursus de développement forment très bien à construire des applications — code, frameworks, bases de données — mais beaucoup moins à les faire tourner en conditions réelles.
+Le point de départ, c'est un constat simple : les cursus de développement forment très bien à construire des applications (code, frameworks, bases de données), mais beaucoup moins à les faire tourner en conditions réelles.
 
 [click] Or une application ne vit pas seule dans un dépôt Git. Entre le code et l'utilisateur, il y a toute une pile : réseau, serveurs, conteneurs, certificats… Tant qu'on ne comprend pas ces couches, on ne sait ni déployer sereinement, ni diagnostiquer une panne, ni faire évoluer le service.
 
@@ -99,7 +99,7 @@ Le problème que la formation adresse tient dans cette phrase que tout le monde 
 
 [click] L'objectif, c'est le trajet entre cette phrase et un vrai service : déployé quelque part, disponible même en cas de panne, et automatisé pour que chaque mise à jour ne soit pas une opération à risque.
 
-[click] Autrement dit : combler le fossé entre le code applicatif — que les étudiants maîtrisent déjà — et l'infrastructure qui le fait vivre. C'est exactement le périmètre du cours, ni plus, ni moins.
+[click] Autrement dit : combler le fossé entre le code applicatif, que les étudiants maîtrisent déjà, et l'infrastructure qui le fait vivre. C'est exactement le périmètre du cours, ni plus, ni moins.
 -->
 
 ---
@@ -137,9 +137,9 @@ glow: right
 <!--
 Le cours s'articule autour de trois verbes.
 
-[click] D'abord **comprendre** : [click] suivre le cheminement complet d'une requête web, du navigateur jusqu'à la base de données. C'est le socle — sans ça, le reste est de la recette de cuisine.
+[click] D'abord **comprendre** : [click] suivre le cheminement complet d'une requête web, du navigateur jusqu'à la base de données. C'est le socle, sans ça, le reste est de la recette de cuisine.
 
-[click] Ensuite **déployer** : [click] faire tourner l'application sur de vraies machines, en montant en complexité — VPS, conteneurs, puis cloud managé.
+[click] Ensuite **déployer** : [click] faire tourner l'application sur de vraies machines, en montant en complexité (VPS, conteneurs, puis cloud managé).
 
 [click] Enfin **automatiser** : [click] arriver à des déploiements reproductibles, pilotés par Git, comme en production dans l'industrie.
 
@@ -176,15 +176,15 @@ glow: left
 </div>
 
 <!--
-Voici le découpage en cinq modules. Je les donne rapidement, sans détailler — le contenu précis est prêt, on pourra y revenir en questions.
+Voici le découpage en cinq modules. Je les donne rapidement, sans détailler : le contenu précis est prêt, on pourra y revenir en questions.
 
-[click] Module 1, les fondations réseau : DNS, HTTP, reverse proxy — l'anatomie d'une requête web. Environ deux heures.
+[click] Module 1, les fondations réseau : DNS, HTTP, reverse proxy, soit l'anatomie d'une requête web. Environ deux heures.
 
 [click] Module 2, hébergement et conteneurs : où faire tourner l'application, et comment Docker isole les dépendances. Trois heures.
 
 [click] Module 3, haute disponibilité : pourquoi un seul serveur ne suffit pas, et la réponse des orchestrateurs, jusqu'à Kubernetes. Trois heures.
 
-[click] Module 4, cloud public : le catalogue de ressources managées — stockage, auto-scaling, bases de données. Trois heures.
+[click] Module 4, cloud public : le catalogue de ressources managées (stockage, auto-scaling, bases de données). Trois heures.
 
 [click] Module 5, automatisation et GitOps : l'infrastructure décrite par le code, avec Terraform, Ansible et ArgoCD. Deux heures.
 
@@ -216,11 +216,11 @@ Pas de théorie hors sol : les limites de chaque étape motivent la suivante.
 </div>
 
 <!--
-Un mot sur la pédagogie, parce que c'est le cœur de la proposition : un fil rouge unique. La même application — une API avec sa base de données — est déployée quatre fois au fil des TP.
+Un mot sur la pédagogie, parce que c'est le cœur de la proposition : un fil rouge unique. La même application, une API avec sa base de données, est déployée quatre fois au fil des TP.
 
 [click] D'abord en local avec Docker Compose, [click] puis sur un VPS avec un reverse proxy configuré à la main, [click] puis sur un Kubernetes local, [click] et enfin sur un Kubernetes managé dans le cloud.
 
-[click] L'intérêt : pas de théorie hors sol. À chaque étape, les étudiants constatent eux-mêmes les limites — panne du serveur, mise à jour qui coupe le service — et c'est ce constat qui motive l'étape suivante. Chaque notion est reliée à un déploiement observable.
+[click] L'intérêt : pas de théorie hors sol. À chaque étape, les étudiants constatent eux-mêmes les limites (panne du serveur, mise à jour qui coupe le service), et c'est ce constat qui motive l'étape suivante. Chaque notion est reliée à un déploiement observable.
 -->
 
 ---
@@ -245,13 +245,13 @@ Un socle complet pour rendre un développeur<br>autonome sur l'infrastructure de
 <!--
 Pour résumer ce que la formation apporte, quatre progressions :
 
-[click] du navigateur au serveur — comprendre le trajet d'une requête ;
+[click] du navigateur au serveur : comprendre le trajet d'une requête ;
 
-[click] du processus au conteneur — packager proprement une application ;
+[click] du processus au conteneur : packager proprement une application ;
 
-[click] du VPS au cluster — concevoir une infrastructure qui résiste aux pannes ;
+[click] du VPS au cluster : concevoir une infrastructure qui résiste aux pannes ;
 
-[click] et du manuel au GitOps — automatiser pour que les déploiements soient reproductibles.
+[click] et du manuel au GitOps : automatiser pour que les déploiements soient reproductibles.
 
 [click] En une phrase : un socle complet pour rendre un développeur autonome sur l'infrastructure de ses applications. C'est le sujet que je vous propose de valider.
 -->
@@ -264,9 +264,9 @@ class: text-center
 
 <h1 class="module-word" important-text-3em>Merci</h1>
 
-<div op50 mt-4>Ingénierie des Infrastructures Web & Cloud — Validation du sujet</div>
+<div op50 mt-4>Ingénierie des Infrastructures Web & Cloud : Validation du sujet</div>
 
 <!--
-Merci de votre attention. Je suis preneur de vos questions — sur le périmètre, le volume horaire, les prérequis ou le détail des modules, dont le contenu complet est déjà rédigé.
+Merci de votre attention. Je suis preneur de vos questions : sur le périmètre, le volume horaire, les prérequis ou le détail des modules, dont le contenu complet est déjà rédigé.
 -->
 

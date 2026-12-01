@@ -1,11 +1,11 @@
 ---
 theme: default
-title: cliprr — 200 clips par soir, un pouce
+title: "cliprr : 200 clips par soir, un pouce"
 slug: cliprr
 event: Développement mobile Flutter · Projet final
 date: 2026-12-01
 lang: fr
-description: L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder — avec des demandes de clip gardées hors ligne en SQLite.
+description: L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip gardées hors ligne en SQLite.
 status: ready
 tags:
   - flutter
@@ -87,7 +87,7 @@ glow: top
 </div>
 
 <div op50 text-base mt-10 text-center v-click="6">
-Web AdonisJS · Vue · PostgreSQL · ffmpeg — un seul geste humain : décider.
+Web AdonisJS · Vue · PostgreSQL · ffmpeg. Un seul geste humain : décider.
 </div>
 
 <!--
@@ -239,8 +239,8 @@ glow: right
     <div op50 text-sm uppercase tracking-wider flex="~ gap-1 items-center"><div i-ph-arrow-left-bold /> Swipe</div>
     <div>À valider</div><div text-lime-600>valide</div><div text-rose-600>rejette</div>
     <div>Validés</div><div text-lime-600>marque publié</div><div text-rose-600>rejette</div>
-    <div>Publiés</div><div op30>—</div><div op30>—</div>
-    <div>Rejetés</div><div text-lime-600>repêche</div><div op30>—</div>
+    <div>Publiés</div><div op30>-</div><div op30>-</div>
+    <div>Rejetés</div><div text-lime-600>repêche</div><div op30>-</div>
   </div>
 
   <div flex="~ col gap-3" mt-8 text-base>
@@ -291,7 +291,7 @@ glow: left
   </div>
   <div v-click="3">
     <div flex="~ gap-3 items-center"><div i-ph-wifi-slash-duotone text-rose-600 text-2xl /> Même sans réseau</div>
-    <div op50 text-base mt-2>C’est la donnée centrale de l’app : CRUD, recherche, filtre, synthèse — hors ligne.</div>
+    <div op50 text-base mt-2>C’est la donnée centrale de l’app : CRUD, recherche, filtre, synthèse, hors ligne.</div>
   </div>
 </div>
 </div>
@@ -345,7 +345,7 @@ glow: left
 
 <!--
 Le modèle métier : une ClipRequest. Son identifiant est un UUID généré sur le
-téléphone — on verra pourquoi c'est important pour la synchro. Une chaîne, le
+téléphone, on verra pourquoi c'est important pour la synchro. Une chaîne, le
 moment visé, une note en texte libre, et createdAt / updatedAt pour la
 traçabilité.
 
@@ -384,7 +384,7 @@ glow: right
     <div i-ph-device-mobile-duotone text-blue-600 text-2xl flex-none />
     <div>
       <div font-mono text-base>lib/ui</div>
-      <div op50 text-base mt-1>affiche l’état, transmet les gestes — aucun SQL, aucun appel HTTP</div>
+      <div op50 text-base mt-1>affiche l’état, transmet les gestes : aucun SQL, aucun appel HTTP</div>
     </div>
   </div>
   <div flex="~ gap-3 items-start" v-click="2">
@@ -416,8 +416,8 @@ L'architecture en quatre couches.
 [click] La page ne fait qu'afficher l'état du contrôleur et lui transmettre les gestes.
 Aucune requête SQL ni aucun appel HTTP ne part d'une page.
 
-[click] Le contrôleur est un ChangeNotifier. Il expose un état explicite — loading,
-success, empty, error — et chaque état a un rendu visible. Il garde un drapeau
+[click] Le contrôleur est un ChangeNotifier. Il expose un état explicite (loading,
+success, empty, error) et chaque état a un rendu visible. Il garde un drapeau
 « disposed » : une opération asynchrone qui se termine après la fermeture
 de l'écran ne notifie plus personne.
 
@@ -626,7 +626,7 @@ Côté qualité :
 
 [click] flutter analyze sans aucun problème,
 
-[click] 46 tests unitaires et de widgets — dont la migration SQLite et tous les
+[click] 46 tests unitaires et de widgets, dont la migration SQLite et tous les
 cas de synchro.
 
 [click] Trois tests d'intégration sur appareil, dont un qui coupe vraiment le serveur
@@ -698,18 +698,18 @@ class: text-center
 </div>
 
 <!--
-DÉMO — iPhone en recopie d'écran sur le projecteur
+DÉMO : iPhone en recopie d'écran sur le projecteur
 
 Avant le talk : app connectée au serveur (joignable depuis l'iPhone), quelques
 clips dans « À valider », aucune demande de clip en base, iPhone recopié,
 mode avion PAS encore activé.
 
-[click] Partie 1 — le tri (30 s, connecté)
+[click] Partie 1 : le tri (30 s, connecté)
 1. Ouvrir l'app sur le fil « À valider ». Défiler verticalement : clip suivant.
 2. Swipe à droite → validé (toast). Swipe à gauche → rejeté.
 3. « Détails » sur un clip : titre, hashtags, transcription. Fermer.
 
-[click] Partie 2 — les demandes de clip, sans réseau (1 min 30)
+[click] Partie 2 : les demandes de clip, sans réseau (1 min 30)
 4. Activer le mode avion devant la salle. Chaînes → « Demandes de clip ».
 5. « Nouvelle demande » → « Enregistrer » à vide → « Chaîne requise »,
    « Décrivez le moment ».
@@ -747,6 +747,6 @@ TikTok × Tinder pour trier · SQLite et synchro hors ligne pour clipper
 </div>
 
 <!--
-Merci. Je suis disponible pour vos questions — architecture, synchro, ou le
+Merci. Je suis disponible pour vos questions : architecture, synchro, ou le
 côté serveur de cliprr.
 -->

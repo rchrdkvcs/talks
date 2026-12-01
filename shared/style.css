@@ -140,12 +140,12 @@
 }
 
 /* -----------------------------------------------------------------------
- * Presentation Identity — design language (voir docs/adr/0003)
+ * Presentation Identity : design language (voir docs/adr/0003)
  * Une idée par slide, hiérarchie par opacité (op50/op75), révélations
  * v-click, grilles icône → flèche → description, chips, séparateurs serif.
  * -------------------------------------------------------------------- */
 
-/* Chip translucide — outils, étapes de flux, badges */
+/* Chip translucide : outils, étapes de flux, badges */
 .chip {
   display: inline-flex;
   align-items: center;
@@ -157,7 +157,7 @@
   white-space: nowrap;
 }
 
-/* Grand mot serif — séparateurs de section, accents typographiques */
+/* Grand mot serif : séparateurs de section, accents typographiques */
 .module-word {
   font-family: ui-serif, 'Bodoni Moda', Georgia, serif;
   font-weight: 500;
