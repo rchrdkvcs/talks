@@ -1,6 +1,6 @@
-# cliprr — 200 clips par soir, un pouce
+# cliprr : 200 clips par soir, un pouce
 
-L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder — avec des demandes de clip gardées hors ligne en SQLite.
+L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip gardées hors ligne en SQLite.
 
 ## Metadata
 

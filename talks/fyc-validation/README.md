@@ -1,18 +1,19 @@
-# Ingénierie des Infrastructures Web & Cloud — Validation du sujet
+# Ingénierie des Infrastructures Web & Cloud : Validation du sujet
 
-Ingénierie des Infrastructures Web & Cloud — Validation du sujet presentation.
+Pitch de validation du sujet de la formation Ingénierie des Infrastructures Web & Cloud.
 
 ## Metadata
 
 - Slug: fyc-validation
-- Status: draft
+- Status: ready
 - Date: 2026-07-10
 - Language: fr
 - Event: FYC
+- Tags: cloud, formation, infrastructure, web
 
 ## Links
 
-- Slides: /talks/fyc-validation/
+- Slides: /fyc-validation/
 - PDF: /artifacts/fyc-validation.pdf
 - Source: talks/fyc-validation/slides.md
 

@@ -1,16 +1,26 @@
 # Déployer une API à différentes échelles
 
-Présentation synthétique du parcours, de l’équipe et du fil rouge `demo-fyc-api`.
+Présentation synthétique du parcours, de l'équipe et du fil rouge demo-fyc-api.
 
-- Statut : ready
-- Événement : Déployer une API à différentes échelles
-- Dossier : `talks/fyc`
+## Metadata
 
-## Parcours
+- Slug: fyc
+- Status: ready
+- Date: 2026-07-10
+- Language: fr
+- Event: Déployer une API à différentes échelles
+- Tags: cloud, formation, infrastructure, web
 
-Le deck tient en 8 slides : équipe, objectif, syllabus, progression, dépôt fil rouge et résultats attendus.
+## Links
 
-## Fil rouge
+- Slides: /fyc/
+- PDF: /artifacts/fyc.pdf
+- Source: talks/fyc/slides.md
 
-- Dépôt : https://github.com/rchrdkvcs/demo-fyc-api
-- Stack : AdonisJS / TypeScript + PostgreSQL
+## Commands
+
+```bash
+pnpm dev -- fyc
+pnpm build -- fyc
+pnpm export -- fyc
+```

@@ -1,4 +1,4 @@
-# Losyma — architecture d’un webmail Symfony
+# Losyma : architecture d’un webmail Symfony
 
 Architecture technique d’un webmail interne construit avec Symfony, Twig, Doctrine et Mercure.
 

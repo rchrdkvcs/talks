@@ -1,6 +1,6 @@
-# Example Talk
+# Base complete Slidev
 
-Minimal talk used to validate the personal Slidev talk manager.
+Deck de reference montrant plusieurs types de slides, contenus, medias et visualisations.
 
 ## Metadata
 
@@ -12,7 +12,7 @@ Minimal talk used to validate the personal Slidev talk manager.
 
 ## Links
 
-- Slides: /talks/example-talk/
+- Slides: /example-talk/
 - PDF: /artifacts/example-talk.pdf
 - Source: talks/example-talk/slides.md
 
