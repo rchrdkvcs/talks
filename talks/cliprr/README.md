@@ -1,14 +1,15 @@
-# cliprr — le tri de clips dans la poche
+# cliprr — 200 clips par soir, un pouce
 
-Application Flutter compagnon de cliprr, un clipper automatique de streams Twitch pour TikTok — trier les clips d'un geste et demander un clip pendant un live, même hors ligne.
+L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder — avec des demandes de clip gardées hors ligne en SQLite.
 
 ## Metadata
 
 - Slug: cliprr
-- Status: draft
+- Status: ready
 - Date: 2026-12-01
 - Language: fr
 - Event: Développement mobile Flutter · Projet final
+- Duration: 7min
 - Tags: changenotifier, flutter, offline-first, sqlite
 
 ## Links

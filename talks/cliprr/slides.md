@@ -6,7 +6,7 @@ event: Développement mobile Flutter · Projet final
 date: 2026-12-01
 lang: fr
 description: L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder — avec des demandes de clip gardées hors ligne en SQLite.
-status: draft
+status: ready
 tags:
   - flutter
   - sqlite
@@ -173,7 +173,7 @@ glow: bottom
 <div grid="~ cols-[1fr_min-content_1fr] gap-8 items-center" mt-6>
 
 <div flex="~ gap-6 items-center" v-click="1">
-  <img src="/screens/02-fil.jpg" alt="Fil de clips à valider" rounded-2xl h-88 />
+  <img src="/screens/02-fil.jpg" alt="Fil de clips à valider" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-88 />
   <div>
     <div flex="~ gap-2 items-center" text-xl><div i-logos-tiktok-icon /> TikTok</div>
     <div op50 text-base mt-3>un clip plein écran,<br>le suivant d’un geste vertical</div>
@@ -183,7 +183,7 @@ glow: bottom
 <div text-5xl op30 v-click="2">×</div>
 
 <div flex="~ gap-6 items-center" v-click="2">
-  <img src="/screens/11-swipe-explication.jpg" alt="Swipe à gauche pour rejeter, à droite pour valider" rounded-2xl h-88 />
+  <img src="/screens/11-swipe-explication.jpg" alt="Swipe à gauche pour rejeter, à droite pour valider" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-88 />
   <div>
     <div flex="~ gap-2 items-center" text-xl><div i-ph-heart-duotone text-rose-600 /> Tinder</div>
     <div op50 text-base mt-3 whitespace-nowrap>à droite : j’aime<br>à gauche : j’aime pas</div>
@@ -228,8 +228,8 @@ glow: right
 <div grid="~ cols-[max-content_auto] gap-12 items-center" mt-6>
 
 <div flex="~ gap-4">
-  <img src="/screens/02-fil.jpg" alt="Fil de clips à valider" rounded-2xl h-88 />
-  <img src="/screens/08-reglages.jpg" alt="Écran des réglages" rounded-2xl h-88 v-click="4" />
+  <img src="/screens/02-fil-valides.jpg" alt="Onglet Validés du fil" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-88 />
+  <img src="/screens/08-reglages.jpg" alt="Écran des réglages" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-88 v-click="4" />
 </div>
 
 <div>
@@ -247,7 +247,7 @@ glow: right
     <div flex="~ gap-3 items-center" v-click><div i-ph-hand-tap-duotone text-blue-600 text-xl /> <span>Boutons équivalents à côté de la vidéo</span></div>
     <div flex="~ gap-3 items-center" v-click><div i-ph-arrow-counter-clockwise-duotone text-amber-600 text-xl /> <span>Retrait immédiat, retour du clip si le serveur refuse</span></div>
     <div flex="~ gap-3 items-center" v-click><div i-ph-note-pencil-duotone text-purple-600 text-xl /> <span>« Détails » : titre, hashtags, sous-titres, transcription</span></div>
-    <div flex="~ gap-3 items-center" v-click><div i-ph-gear-six-duotone text-lime-600 text-xl /> <span>Réglages : onglet Rejetés, lecture auto, son, vibrations</span></div>
+    <div flex="~ gap-3 items-center" v-click><div i-ph-gear-six-duotone text-lime-600 text-xl /> <span>Réglages : onglet Rejetés, ordre, lecture auto, son, vibrations</span></div>
   </div>
 </div>
 </div>
@@ -266,7 +266,7 @@ refuse, le clip revient à sa place avec le message d'erreur.
 feuille avec titre, hashtags, sous-titres et transcription.
 
 [click] Enfin, les réglages : le bilan des 7 derniers jours, l'onglet Rejetés à
-afficher ou non, la lecture automatique, le son au démarrage et les vibrations.
+afficher ou non, l'ordre des clips, la lecture automatique, le son au démarrage et les vibrations.
 -->
 
 ---
@@ -277,8 +277,8 @@ glow: left
 
 <div grid="~ cols-[max-content_max-content_auto] gap-10 items-center" mt-6>
 
-<img src="/screens/06-chaines.jpg" alt="Page Chaînes avec le bouton Clipper" rounded-2xl h-88 v-click="1" />
-<img src="/screens/10-nouvelle-demande.jpg" alt="Formulaire de nouvelle demande de clip" rounded-2xl h-88 v-click="2" />
+<img src="/screens/06-chaines.jpg" alt="Page Chaînes avec le bouton Clipper" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-88 v-click="1" />
+<img src="/screens/10-nouvelle-demande.jpg" alt="Formulaire de nouvelle demande de clip" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-88 v-click="2" />
 
 <div flex="~ col gap-7" text-lg>
   <div v-click="1">
@@ -559,7 +559,7 @@ glow: right
 
 <div grid="~ cols-[2fr_3fr] gap-14 items-center" mt-6>
 
-<img src="/screens/12-gestes-conflit.jpg" alt="Swipe horizontal et défilement vertical sur le même écran" rounded-2xl h-95 mx-auto />
+<img src="/screens/12-gestes-conflit.jpg" alt="Swipe horizontal et défilement vertical sur le même écran" rounded-2xl class="ring-1 ring-black/10 shadow-xl" h-95 mx-auto />
 
 <div flex="~ col gap-7" text-lg>
   <div v-click>
