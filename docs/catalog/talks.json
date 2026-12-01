@@ -2,7 +2,7 @@
   {
     "slug": "cliprr",
     "title": "cliprr : 200 clips par soir, un pouce",
-    "description": "L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip gardées hors ligne en SQLite.",
+    "description": "L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip qui marchent même hors ligne.",
     "status": "ready",
     "date": "2026-12-01",
     "lang": "fr",
@@ -11,10 +11,9 @@
     "venue": null,
     "duration": "7min",
     "tags": [
-      "changenotifier",
       "flutter",
-      "offline-first",
-      "sqlite"
+      "mobile",
+      "twitch"
     ],
     "links": {
       "slides": "/cliprr/",

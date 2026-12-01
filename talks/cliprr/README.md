@@ -1,6 +1,6 @@
 # cliprr : 200 clips par soir, un pouce
 
-L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip gardées hors ligne en SQLite.
+L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip qui marchent même hors ligne.
 
 ## Metadata
 
@@ -10,7 +10,7 @@ L'application Flutter qui transforme la revue de centaines de clips Twitch en un
 - Language: fr
 - Event: Développement mobile Flutter · Projet final
 - Duration: 7min
-- Tags: changenotifier, flutter, offline-first, sqlite
+- Tags: flutter, mobile, twitch
 
 ## Links
 

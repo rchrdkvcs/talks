@@ -9,11 +9,11 @@ Generated from Talk Metadata. Run `pnpm sync` to refresh.
 - Date: 2026-12-01
 - Language: fr
 - Event: Développement mobile Flutter · Projet final
-- Tags: changenotifier, flutter, offline-first, sqlite
+- Tags: flutter, mobile, twitch
 - Slides: /cliprr/
 - PDF: /artifacts/cliprr.pdf
 
-L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip gardées hors ligne en SQLite.
+L'application Flutter qui transforme la revue de centaines de clips Twitch en un fil vertical façon TikTok, trié d'un swipe façon Tinder, avec des demandes de clip qui marchent même hors ligne.
 
 ## Losyma : architecture d’un webmail Symfony
 
