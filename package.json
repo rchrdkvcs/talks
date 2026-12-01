@@ -13,7 +13,8 @@
     "catalog": "tsx scripts/talks.ts catalog",
     "publish": "tsx scripts/talks.ts publish",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "prototype:home": "tsx docs/prototypes/home-landing/build.ts && python3 -m http.server 4173 -d dist"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
