@@ -5,7 +5,7 @@ Investor pitch for Openlink, a self-hosted short link and QR code platform, with
 ## Metadata
 
 - Slug: openlink
-- Status: draft
+- Status: ready
 - Date: 2026-12-02
 - Language: en
 - Event: Business English · Create Your Own Start-Up
