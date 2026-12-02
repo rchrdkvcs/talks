@@ -265,6 +265,8 @@ importers:
 
   talks/losyma: {}
 
+  talks/openlink: {}
+
 packages:
 
   '@antfu/eslint-config@10.0.0':

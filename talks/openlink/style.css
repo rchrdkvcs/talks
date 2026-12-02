@@ -1,0 +1,46 @@
+@import '../../shared/style.css';
+
+/* Cover: the scrambled short link. */
+.ol-scramble {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.2rem;
+  white-space: nowrap;
+  min-height: 1.8em;
+}
+
+.ol-scramble[data-index='1'] {
+  color: var(--talk-accent);
+}
+
+/* Screenshot stage: shots stack, each newer one slides in over the previous. */
+.stage {
+  width: 560px;
+  aspect-ratio: 2992 / 1798;
+  border-radius: 0.9rem;
+  box-shadow: 0 24px 48px -20px rgb(36 32 27 / 0.45);
+  outline: 1px solid rgb(36 32 27 / 0.15);
+}
+
+.shot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.9rem;
+  object-fit: cover;
+}
+
+.slidev-vclick-target:not(.slidev-vclick-hidden).shot:not(.shot-base) {
+  animation: ol-shot 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes ol-shot {
+  from {
+    transform: translateY(28px) scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
