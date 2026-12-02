@@ -20,6 +20,19 @@ export function labelTalk(talk: Talk) {
   return `${talk.slug} - ${talk.metadata.title} (${meta})`
 }
 
+// Short label for the interactive picker: the title, plus the status when the
+// talk is not ready. The slug and event go in the focused-choice description.
+export function pickerChoice(talk: Talk) {
+  const { title, status, date, event } = talk.metadata
+  return {
+    title: status === 'ready'
+      ? title
+      : `${title} (${status})`,
+    description: [talk.slug, date, event].filter(Boolean).join(' · '),
+    value: talk.slug,
+  }
+}
+
 export async function pickTalk(talks: Talk[], options: CommandOptions) {
   if (!talks.length)
     throw new Error('No talks found in ./talks')
@@ -38,10 +51,7 @@ export async function pickTalk(talks: Talk[], options: CommandOptions) {
     type: 'select',
     name: 'slug',
     message: 'Pick a talk',
-    choices: talks.map(talk => ({
-      title: labelTalk(talk),
-      value: talk.slug,
-    })),
+    choices: talks.map(pickerChoice),
   })
 
   const talk = talks.find(talk => talk.slug === result.slug)
