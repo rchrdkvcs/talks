@@ -6,7 +6,7 @@ event: Business English · Create Your Own Start-Up
 date: 2026-12-02
 lang: en
 description: Investor pitch for Openlink, a self-hosted short link and QR code platform, with a €1M seed plan that includes a rebrand away from a crowded name.
-status: draft
+status: ready
 tags:
   - startup
   - pitch
