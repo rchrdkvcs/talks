@@ -43,6 +43,7 @@ pnpm new my-talk-slug --title "My Talk" --event "My Event" --date 2026-11-06 --l
 - Generated catalog files live in `docs/catalog/`.
 - `package.json` inside a talk stays focused on technical scripts.
 - Shared identity and layouts live in `shared`.
+- Default motion lives in `shared` and applies to every talk through `global-bottom.vue` (`SharedMotion`): click reveals rise in, icons pop in, `.grow-x` / `.grow-y` bars and `.stamp-in` are opt-in classes, and `<div data-scramble="first|second" />` cycles texts with a decrypting effect. It is disabled in export and with `prefers-reduced-motion`.
 - Talk-specific components and media stay inside their talk folder.
 - Public paths are derived as `/{talk-slug}/`.
 - PDF artifacts are exported to `dist/artifacts/{talk-slug}.pdf`.
