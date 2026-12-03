@@ -1,0 +1,10 @@
+@import '../../shared/style.css';
+
+.tight-table table {
+  font-size: 0.95rem;
+}
+.tight-table th,
+.tight-table td {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}

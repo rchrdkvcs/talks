@@ -2,6 +2,19 @@
 
 Generated from Talk Metadata. Run `pnpm sync` to refresh.
 
+## Déployer une API à différentes échelles : point à 50 %
+
+- Slug: fyc-seance-3
+- Status: draft
+- Date: 2026-12-04
+- Language: fr
+- Event: FYC · Séance 3
+- Tags: cloud, formation, infrastructure, web
+- Slides: /fyc-seance-3/
+- PDF: /artifacts/fyc-seance-3.pdf
+
+Point d'étape à mi-parcours du cours FYC : plan V2, modules 1 et 2 livrés sur Moodle, évaluations, fabrication des vidéos et suite jusqu'à la soutenance.
+
 ## Openlink: own your links
 
 - Slug: openlink
