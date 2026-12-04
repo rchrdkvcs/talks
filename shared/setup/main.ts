@@ -1,4 +1,5 @@
 import { addSyncMethod } from '@slidev/client'
+import { TRUST_ORIGINS } from '@slidev/client/constants.ts'
 
 // Static builds only sync tabs of one browser (BroadcastChannel). This relays
 // Slidev's sync channels through the worker's WebSocket room for the talk, so
@@ -7,6 +8,11 @@ import { addSyncMethod } from '@slidev/client'
 export default function setupMain() {
   if (import.meta.env.DEV || typeof WebSocket === 'undefined')
     return
+
+  // Slidev only lets a viewer (play mode) drive navigation from localhost.
+  // Trusting the deployed host lets any device lead, not just /presenter.
+  if (!TRUST_ORIGINS.includes(location.hostname))
+    TRUST_ORIGINS.push(location.hostname)
 
   const room = import.meta.env.BASE_URL.replace(/^\/|\/$/g, '') || 'root'
   const url = `${location.protocol === 'https:'
@@ -18,6 +24,23 @@ export default function setupMain() {
   const early = new Map<string, object>()
   let socket: WebSocket
 
+  // Slidev drops a navigation update whose sender has the same role as the
+  // receiver (presenter to presenter, viewer to viewer). That rule only makes
+  // sense between tabs of one browser; across devices any combination should
+  // follow, so remote updates get a role no local tab ever has.
+  function fromRemote(state: Record<string, unknown>) {
+    const lastUpdate = state.lastUpdate as Record<string, unknown> | undefined
+    return lastUpdate
+      ? {
+          ...state,
+          lastUpdate: {
+            ...lastUpdate,
+            type: 'remote',
+          },
+        }
+      : state
+  }
+
   function connect() {
     socket = new WebSocket(url)
     socket.addEventListener('open', () => {
@@ -26,11 +49,12 @@ export default function setupMain() {
     })
     socket.addEventListener('message', (event) => {
       const { channel, state } = JSON.parse(event.data)
+      const remote = fromRemote(state)
       const handler = handlers.get(channel)
       if (handler)
-        handler(state)
+        handler(remote)
       else
-        early.set(channel, state)
+        early.set(channel, remote)
     })
     socket.addEventListener('close', () => setTimeout(connect, 1000))
   }
