@@ -220,6 +220,11 @@ export function unoConfigTs() {
 `
 }
 
+export function setupMainTs() {
+  return `export { default } from '../../../shared/setup/main'
+`
+}
+
 export function styleCss() {
   return `@import '../../shared/style.css';
 `

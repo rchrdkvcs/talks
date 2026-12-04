@@ -8,7 +8,7 @@ import { talkReadme } from './catalog.ts'
 import { slugify, templates } from './domain.ts'
 import { validateTalks, validationFailure } from './metadata.ts'
 import { talkDir, talkSlidesPath } from './paths.ts'
-import { globalBottomVue, layoutWrapper, packageJsonFor, slidesFor, styleCss, unoConfigTs } from './templates.ts'
+import { globalBottomVue, layoutWrapper, packageJsonFor, setupMainTs, slidesFor, styleCss, unoConfigTs } from './templates.ts'
 
 export async function createTalk(args: string[]) {
   const options = parseCommandArgs(args)
@@ -101,12 +101,14 @@ export async function createTalk(args: string[]) {
   await fs.mkdir(resolve(target, 'components'), { recursive: true })
   await fs.mkdir(resolve(target, 'public'), { recursive: true })
   await fs.mkdir(resolve(target, 'layouts'), { recursive: true })
+  await fs.mkdir(resolve(target, 'setup'), { recursive: true })
 
   await fs.writeFile(resolve(target, 'slides.md'), slidesFor(metadata, template), 'utf-8')
   await fs.writeFile(resolve(target, 'package.json'), packageJsonFor(slug), 'utf-8')
   await fs.writeFile(resolve(target, 'global-bottom.vue'), globalBottomVue(), 'utf-8')
   await fs.writeFile(resolve(target, 'style.css'), styleCss(), 'utf-8')
   await fs.writeFile(resolve(target, 'uno.config.ts'), unoConfigTs(), 'utf-8')
+  await fs.writeFile(resolve(target, 'setup', 'main.ts'), setupMainTs(), 'utf-8')
   await Promise.all(['intro', 'section', 'quote', 'thanks'].map(layout =>
     fs.writeFile(resolve(target, 'layouts', `${layout}.vue`), layoutWrapper(layout), 'utf-8'),
   ))
