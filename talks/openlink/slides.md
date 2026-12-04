@@ -52,9 +52,9 @@ Good afternoon, everyone.
 
 How many links did you click today? [pause] Most of them went through a service like **Bitly** or **TinyURL**.
 
-I'm the founder of **Openlink**: short links and QR codes, **on your own domain**, with **your own data**.
+I'm the founder of **Openlink**. With Openlink, you create short links and QR codes **on your own domain**, with **your own data**.
 
-One thing about the name: we're going to change it. More on that later.
+Just one thing about the name: we are going to change it. I'll explain why later.
 
 [Slow. Smile. Look at the room, not the screen.]
 -->
@@ -86,17 +86,17 @@ A printed QR code cannot be updated. A dead link on a flyer costs real money.
 <!--
 [0:20 · 45 s]
 
-I'm a developer. I wanted short links **on my own domain**. Turns out lots of companies want the same.
+So, why did I build it? I'm a developer, and I wanted short links **on my own domain**. Then I realised many companies want the same thing.
 
-Emails, posters, packaging: most links go through a **short link service**.
+Because when you use one of these services, there are three problems.
 
-[click] **Someone else's domain**: prices change, you stop paying, links die.
+[click] First, the link lives on **someone else's domain**. If prices change or you stop paying, your links can die.
 
-[click] **Your data leaves**: who clicked, where, which device.
+[click] Second, **your data leaves**: who clicked, where, on which device.
 
-[click] **Tiny free plans**: Bitly gives 5 links, 2 QR codes a month, with ads.
+[click] Third, **free plans are tiny**. Bitly gives you 5 links and 2 QR codes a month, with ads.
 
-[click] Real pain: **10,000 flyers**, one dead QR code, printing money lost.
+[click] And here is the real pain: you print **10,000 flyers**, the QR code dies, and the money is lost.
 -->
 
 ---
@@ -145,21 +145,21 @@ Docker image for AMD64 and ARM64. Running in minutes.
 <!--
 [1:05 · 35 s]
 
-A complete link platform, **one Docker command**.
+That's why we built Openlink: a complete link platform, installed with **one Docker command**.
 
-[click] **Your domains**: custom slug, password, dates, visit limits.
+[click] First, **your domains**, and full control on each link: custom name, password, dates, visit limits.
 
-[click] **QR studio**: branded codes that still scan when printed small.
+[click] Then a **QR studio**, for branded codes that still scan when printed small.
 
-[click] **Smart Routing**: by device or country, A/B tests.
+[click] **Smart Routing** sends visitors to different pages, by device or country.
 
-[click] **Analytics**, but no visitor profiles.
+[click] **Analytics** count visits, but never build visitor profiles.
 
-[click] **Teams**: workspaces, four roles.
+[click] **Teams** can share workspaces, with four roles.
 
-[click] **API and webhooks**: plugs into their tools.
+[click] And an **API with webhooks**, so companies can connect it to their own tools.
 
-[click] Not an idea: **it runs today**.
+[click] And this is not just an idea: **it runs today**.
 -->
 
 ---
@@ -202,15 +202,15 @@ ascii: false
 <!--
 [1:40 · 30 s]
 
-Here's the real product. [One sentence per screen.]
+Let me show you the real product. [One sentence per screen.]
 
-[click] Paste, press Enter: **short link copied**.
+[click] You paste a long link, press Enter, and the **short link is copied**.
 
-[click] **Every setting in one panel**. Real workspace, 57 links.
+[click] For each link, you find **every setting in one panel**. This is a real workspace with 57 links.
 
-[click] **QR codes**: links, Wi-Fi, contact cards.
+[click] You can also make **QR codes**: for links, Wi-Fi or contact cards.
 
-[click] **Link pages**: all your links on one public page.
+[click] And **link pages**: all your links on one simple public page.
 
 [If asked: real data, nothing mocked.]
 -->
@@ -238,13 +238,15 @@ Estimates vary by analyst and scope: Credence Research, Data Horizzon, Insight P
 <!--
 [2:10 · 35 s]
 
-The market: **half a billion to 1.2 billion dollars** in 2025. Analysts disagree, so I give a range.
+So the product works. Now, is there a market for it? Yes.
 
-[click] Growing **9 to 12% a year**. Every company needs trackable links.
+In 2025, link management was worth between **half a billion and 1.2 billion dollars**. Analysts don't agree, so I give you a range.
 
-[click] We don't need all of it. **1% is about 5 million a year.**
+[click] And it grows **9 to 12% every year**, because every company needs links it can track.
 
-[click] Sources at the bottom.
+[click] We don't need the whole market. With just **1%, that's about 5 million a year**.
+
+[click] The sources are at the bottom of the slide.
 -->
 
 ---
@@ -290,17 +292,17 @@ ascii: false
 <!--
 [2:45 · 45 s]
 
-Competitors: **Bitly, Rebrandly, Dub**.
+Of course, we are not alone. Our main competitors are **Bitly, Rebrandly and Dub**.
 
-[click] Roughly **10 to 30 dollars a month** to start.
+[click] Their paid plans start at around **10 to 30 dollars a month**.
 
-[click] Same problem: **your data lives on their servers**.
+[click] But they all share the same problem: **your data lives on their servers**.
 
-[click] Openlink: **you own it**. Your domains, your server, your data.
+[click] Openlink is different in three ways. First, **you own it**: your domains, your server, your data.
 
-[click] **Private by design**: no profiles, GDPR is easier.
+[click] Second, it is **private by design**. No visitor profiles, so GDPR is easier.
 
-[click] **Everything included**: nothing locked behind a pricier plan.
+[click] And third, **everything is included**. Nothing is locked behind a more expensive plan.
 
 [If asked about Dub: also open source. Our edge is full self-hosting plus privacy.]
 -->
@@ -336,15 +338,15 @@ Open core: the free version is the best advertisement for the paid one.
 <!--
 [3:30 · 40 s]
 
-**Open core**, three levels.
+Now, how do we make money? We use an **open core** model, with three levels.
 
-[click] **Community**: free, MIT. Costs us nothing, brings users and trust.
+[click] **Community** is free and open source. It costs us nothing, and it brings users and trust.
 
-[click] **Cloud**, from €9: we host, update, back up. People like self-hosting, not maintaining servers. **Main revenue.**
+[click] **Cloud** starts at 9 euros a month: we host, update and back up for you. Many people like self-hosting, but not managing a server. This is our **main revenue**.
 
-[click] **Business**: support contract, SLA, migration help.
+[click] And **Business** is for bigger companies: support contract, SLA, help with migration.
 
-[click] The free version is **the best ad for the paid one**. Prices are targets.
+[click] So the free version is **the best advertisement for the paid one**. These prices are targets, we will test them.
 -->
 
 ---
@@ -374,15 +376,15 @@ Free users first, paying customers second.
 <!--
 [4:10 · 40 s]
 
-We go **where customers already are**.
+Then, how do we find our first customers? We go **where they already are**.
 
-[click] **Developers**: GitHub, Reddit, Product Hunt. Good docs are our first marketing.
+[click] First, **developers**. They find tools on GitHub, Reddit and Product Hunt. For them, good documentation is our best marketing.
 
-[click] People searching **"Bitly alternative"**: comparison articles, CSV import.
+[click] Second, people who search for a **"Bitly alternative"**. We write comparison articles, and a CSV import makes switching easy.
 
-[click] **Agencies**: one workspace per client, their own domain. A natural reason to pay.
+[click] Third, **agencies**. One workspace per client, each with its own domain. That's a natural reason to pay.
 
-[click] Free users first, then paying ones. Goal: **500 paying customers in year one**.
+[click] So, free users first, then paying ones. Our goal: **500 paying customers in year one**.
 -->
 
 ---
@@ -438,19 +440,19 @@ ascii: false
 <!--
 [4:50 · 60 s]
 
-What do we do with **one million**? The product is built, so the money goes to **making it known**.
+To make this happen, we need **one million euros**. The product is already built, so most of the money goes to **making it known**.
 
-[click] **40% marketing** and community. This is where we win or lose.
+[click] **40% goes to marketing** and community. This is where we win or lose.
 
-[click] **25% product**: small team, integrations.
+[click] **25% goes to the product**: a small team and new integrations.
 
-[click] **15% cloud**, security, support.
+[click] **15% goes to the cloud**, security and support.
 
-[click] **10%, 100,000 euros: a new name.** Remember the start? "Openlink" is taken: **OpenLink Financial**, trading software since 1992, and **OpenLink Software**. Both hold trademarks. Hard to find on Google, too.
+[click] And **10%, 100,000 euros, goes to a new name.** Remember, I talked about it at the start. "Openlink" is already taken: **OpenLink Financial** has sold trading software since 1992, and there is also **OpenLink Software**. Both own the trademark. It also makes us hard to find on Google.
 
-[click] Last **10%**: legal and reserve.
+[click] The **last 10%** goes to legal costs and a reserve.
 
-[click] A plan, not a problem: cleared name, trademark, domains, identity. **Now, while it's cheap.**
+[click] So the rebrand is a plan, not a problem: a new name, a trademark, domains and a new identity. And we do it **now, while it's still cheap**.
 -->
 
 ---
@@ -493,9 +495,9 @@ glow: top
 <!--
 [5:50 · 55 s]
 
-Five years, **one number**: paying workspaces.
+So where will we be in five years? We watch **one number**: paying workspaces.
 
-[click] Year 1: **500**.
+[click] After year 1: **500**.
 
 [click] Year 2: **2,000**.
 
@@ -503,13 +505,13 @@ Five years, **one number**: paying workspaces.
 
 [click] Year 4: **10,000**.
 
-[click] Year 5: **20,000**. At €15 a month, **3.6 million a year**. Still under 1% of the market. Targets, not promises.
+[click] And in year 5: **20,000**. At 15 euros a month, that's **3.6 million a year**, and still less than 1% of the market. These are targets, not promises.
 
-[click] **Europe first**: privacy sells here. Then the US.
+[click] We start with **Europe**, because privacy really matters here. Then we go to the US.
 
-[click] **Risks**: big players cut prices, other open source tools, spammers.
+[click] Of course, there are **risks**: big players can lower their prices, other open source tools exist, and spammers can abuse short links.
 
-[click] **Our answer**: niche first, link health checks, abuse controls, lean team.
+[click] **Our answer**: start with a niche, check link health, block abuse, and keep a small team.
 -->
 
 ---
@@ -536,15 +538,15 @@ Own your links. Back us, and we will make them last.
 <!--
 [6:45 · 60 s, finish before 7:45]
 
-Why invest? Three reasons, on screen:
+To conclude, why should you invest? For three reasons.
 
-- The market **already pays**.
-- The product **already runs**, with more features than many paid tools.
-- A **clear plan**: team, cloud offer, new name.
+- First, the market **already pays**.
+- Second, the product **already runs**, with more features than many paid tools.
+- And third, we have a **clear plan** for the money: the team, the cloud offer, and a new name.
 
-[click] Links are everywhere. People should own them. **Back us, and we'll make them last.**
+[click] Links are everywhere, and people should own them. **Back us, and we'll make them last.**
 
-[click] Thank you. **Any questions?**
+[click] Thank you for listening. **Do you have any questions?**
 
 [Short on time: skip the risks on the previous slide. Extra time: 30-second live demo.]
 -->
