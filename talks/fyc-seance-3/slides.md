@@ -46,9 +46,18 @@ Une même API, du poste local au déploiement automatisé.
 </div>
 
 <!--
-Bonjour. On fait le point sur l'avancement du cours : rapidement le
-contexte, le découpage, puis ce qui est déjà produit et la plateforme
-qu'on utilise en attendant Moodle.
+[0:00 · 30 s]
+
+Bonjour. Aujourd'hui, un point d'avancement sur notre cours : « Déployer
+une API à différentes échelles ».
+
+Le programme : le contexte en une slide, le découpage des modules, ce qui
+est déjà produit, et la plateforme qu'on utilise en attendant Moodle.
+
+Le chiffre à retenir : on est à 85 % d'avancement global. On y revient
+dans deux slides.
+
+[Transition] D'abord, le contexte.
 -->
 
 ---
@@ -95,9 +104,23 @@ Le code ne change pas : seule l'infrastructure change.
 </div>
 
 <!--
-Le principe ne change pas depuis la séance 2 : une API simple, un CRUD de
-tweets avec des sondes /health et /ready, qu'on déploie à quatre échelles.
-Chaque étape montre ses limites, ce qui motive l'étape suivante.
+[0:30 · 1 min]
+
+Le cours dure environ 13 heures, en ligne. Le principe : une seule API,
+AdonisJS et PostgreSQL, qu'on déploie quatre fois. Le code ne change pas,
+seule l'infrastructure change.
+
+[click] Module 1 : sur un poste, avec Docker et Compose.
+
+[click] Module 2 : sur un serveur, un VPS derrière Nginx avec TLS.
+
+[click] Module 3 : sur un cluster Kubernetes, en local avec k3d.
+
+[click] Module 4 : en GitOps, Argo CD déploie depuis Git.
+
+Chaque échelle montre ses limites, et ces limites motivent la suivante.
+
+[Transition] Concrètement, comment c'est découpé ?
 -->
 
 ---
@@ -170,10 +193,27 @@ glow: left
 </div>
 
 <!--
-Le plan V2 validé en novembre : 12 chapitres, chacun avec son texte, sa
-vidéo et son quiz. Un TP par module, un cas pratique final avec sa
-correction vidéo, et un test de positionnement au début et un test final
-à la fin.
+[1:30 · 1 min]
+
+Chaque chapitre suit le même format : un texte d'environ deux pages et
+demie, une vidéo de 5 à 8 minutes, et un quiz de 5 questions.
+
+[click] Module 1 : du serveur au conteneur, l'image, puis la stack avec
+Compose. TP1 : la stack locale.
+
+[click] Module 2 : publier l'image, déployer sur un VPS, puis les limites
+d'une seule machine. TP2 sur le VPS.
+
+[click] Module 3 : l'état désiré, le déploiement sur k3d, puis la
+résilience et le scaling. TP3 en Kubernetes local.
+
+[click] Module 4 : Git comme source de vérité, Argo CD, et le cas pratique
+final. TP4 en GitOps.
+
+[click] Autour : une introduction avec un test de positionnement, et à la
+fin la correction du cas pratique, une ouverture et le test final.
+
+[Transition] Où en est-on sur tout ça ?
 -->
 
 ---
@@ -210,11 +250,22 @@ glow: top
 </div>
 
 <!--
-Le chiffre global : 85 %, la moyenne des quatre lots.
+[2:30 · 1 min]
 
-Tout l'écrit est terminé, les QCM aussi, les TP et le dépôt sont prêts
-jusqu'au corrigé du cas pratique. Il reste les vidéos : 6 sur 16, celles
-des modules 1 et 2.
+On a découpé le travail en quatre lots.
+
+[click] Le contenu écrit : terminé, 21 pages sur 21.
+
+[click] Les QCM : terminés, 103 questions.
+
+[click] Les TP et le dépôt : terminés, 4 TP et 13 tags.
+
+[click] Les vidéos : 6 sur 16, celles des modules 1 et 2. C'est le seul lot
+en cours.
+
+[click] La moyenne des quatre lots donne 85 % d'avancement global.
+
+[Transition] Détaillons chaque lot, en commençant par le texte.
 -->
 
 ---
@@ -268,11 +319,25 @@ glow: right
 </div>
 
 <!--
-Tout le contenu écrit des quatre modules est rédigé : les 12 chapitres,
-les 4 TP, le cas pratique et sa correction, l'intro et la conclusion.
+[3:30 · 1 min]
 
-Côté évaluation : 103 questions, chacune avec la bonne réponse et une
-explication affichée après validation.
+Tout le texte des quatre modules est rédigé.
+
+[click] 21 pages de cours.
+
+[click] Environ 200 000 signes, soit une cinquantaine de pages A4.
+
+[click] 13 quiz, avec la correction et une explication pour chaque réponse.
+
+[click] Et 103 questions de QCM au total.
+
+[click] Les pages : les 12 chapitres, les 4 TP, le cas pratique et sa
+correction, plus l'introduction, les prérequis et l'ouverture.
+
+[click] Les QCM : 8 questions de positionnement, 55 dans les quiz de
+chapitre, et 40 au test final, 10 par module.
+
+[Transition] Passons à la pratique.
 -->
 
 ---
@@ -318,12 +383,30 @@ glow: left
 </div>
 
 <!--
-Les TP s'appuient sur un vrai dépôt GitHub, versionné par tag : un tag par
-chapitre, de 0.1 à 4.3. Un apprenant qui décroche repart du checkpoint
-suivant avec un simple git checkout.
+[4:30 · 1 min 15]
 
-Chaque TP pointe sur son tag de départ, et le tag 4.3 est le corrigé du
-cas pratique. Le code est terminé jusqu'au bout.
+Les TP reposent sur un vrai dépôt GitHub : demo-fyc-api.
+
+[click] L'apprenant clone le dépôt, fait un git checkout sur le tag du
+chapitre, et lance la stack. Il repart toujours d'un état qui marche.
+
+[click] Il y a un tag par chapitre, de 0.1 à 4.3. Si un apprenant décroche,
+il reprend au checkpoint suivant.
+
+[click] TP1 part du tag 1.3 : lancer la stack et prouver que les données
+persistent.
+
+[click] TP2 part du tag 2.2 : déployer sur un VPS, puis provoquer des pannes.
+
+[click] TP3 part du tag 3.3 : tuer un Pod et déclencher l'autoscaling.
+
+[click] TP4 part du tag 4.2 : synchroniser avec Argo CD et corriger une
+dérive.
+
+[click] Le tag 4.3 est le corrigé du cas pratique : livrer une route
+/version uniquement en passant par Git. Le code est terminé jusqu'au bout.
+
+[Transition] Le dernier lot : les vidéos.
 -->
 
 ---
@@ -336,15 +419,15 @@ glow: bottom
 
 <div grid="~ cols-[1fr_auto] gap-12 items-start" mt-8>
   <div grid="~ cols-2 gap-3" text-base>
-    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click><span font-mono text-accent text-sm>1.1</span> Du serveur au conteneur</div>
-    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click><span font-mono text-accent text-sm>2.1</span> Publier l'image</div>
-    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-after><span font-mono text-accent text-sm>1.2</span> Construire l'image</div>
-    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-after><span font-mono text-accent text-sm>2.2</span> Déployer sur un VPS</div>
-    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-after><span font-mono text-accent text-sm>1.3</span> Lancer la stack avec Compose</div>
-    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-after><span font-mono text-accent text-sm>2.3</span> Les limites d'une machine</div>
+    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click="1"><span font-mono text-accent text-sm>1.1</span> Du serveur au conteneur</div>
+    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click="2"><span font-mono text-accent text-sm>2.1</span> Publier l'image</div>
+    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click="1"><span font-mono text-accent text-sm>1.2</span> Construire l'image</div>
+    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click="2"><span font-mono text-accent text-sm>2.2</span> Déployer sur un VPS</div>
+    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click="1"><span font-mono text-accent text-sm>1.3</span> Lancer la stack avec Compose</div>
+    <div class="panel" px-4 py-3 flex="~ gap-3 items-center" v-click="2"><span font-mono text-accent text-sm>2.3</span> Les limites d'une machine</div>
   </div>
 
-  <div flex="~ col gap-5" text-base w-72 v-click>
+  <div flex="~ col gap-5" text-base w-72 v-click="3">
     <div flex="~ gap-3 items-start"><div i-pixelarticons-video text-accent text-xl flex-none mt-0.5 /><div>Motion et screencasts<div text-muted text-sm>scènes en code, démos rejouées sur le vrai dépôt</div></div></div>
     <div flex="~ gap-3 items-start"><div i-pixelarticons-subtitles text-accent text-xl flex-none mt-0.5 /><div>Sous-titres français<div text-muted text-sm>générés depuis le script de la voix off</div></div></div>
     <div flex="~ gap-3 items-start"><div i-pixelarticons-hourglass text-muted text-xl flex-none mt-0.5 /><div>Reste 10 vidéos<div text-muted text-sm>modules 3 et 4, intro, correction, conclusion</div></div></div>
@@ -352,13 +435,23 @@ glow: bottom
 </div>
 
 <!--
-Les six vidéos des modules 1 et 2 sont montées, sous-titrées et en ligne :
-environ 45 minutes au total.
+[5:45 · 1 min]
 
-Les visuels sont du code, et les démos sont rejouées automatiquement sur
-le dépôt : si le code change, on relance le rendu.
+Les vidéos des modules 1 et 2 sont terminées, montées, sous-titrées et
+en ligne : environ 45 minutes.
 
-Il reste dix vidéos, dont les scripts des modules 3 et 4 sont prêts.
+[click] Module 1 : du serveur au conteneur, construire l'image, lancer la
+stack avec Compose.
+
+[click] Module 2 : publier l'image, déployer sur un VPS, les limites d'une
+machine.
+
+[click] Côté fabrication : les animations sont du code, et les démos sont
+rejouées sur le vrai dépôt. Les sous-titres sont générés depuis le script
+de la voix off. Il reste 10 vidéos : les modules 3 et 4, l'introduction,
+la correction et la conclusion.
+
+[Transition] Tout ce contenu, on l'a déjà rassemblé quelque part.
 -->
 
 ---
@@ -383,14 +476,26 @@ glow: right
 </div>
 
 <!--
-Pour rassembler le contenu sans attendre Moodle, on a monté une plateforme
-temporaire : fyc.rchrdkvcs.dev.
+[6:45 · 1 min 15]
 
-Les vidéos sont stockées sur un bucket compatible S3, avec les sous-titres
-en .srt et en .vtt. Les quiz sont corrigés directement dans la page.
+En attendant la plateforme Moodle finale, on a mis en ligne notre propre
+plateforme : fyc.rchrdkvcs.dev.
 
-C'est une solution d'attente : à la livraison de Moodle, on y importe le
-même contenu.
+[click] Voici un chapitre : la vidéo avec ses sous-titres, et le sommaire
+du cours à droite.
+
+[click] Tout le cours est au même endroit : les 21 pages, les quiz corrigés,
+et la progression de l'apprenant.
+
+[click] Les vidéos sont stockées sur un bucket S3, Cloudflare R2, avec les
+sous-titres en .srt et en .vtt.
+
+[click] Le contenu est écrit en Markdown : on réutilisera les mêmes fichiers
+pour l'import dans Moodle.
+
+[click] C'est une solution d'attente, jusqu'à la livraison de Moodle.
+
+[Transition] Pour finir, la suite.
 -->
 
 ---
@@ -411,8 +516,17 @@ class: text-center
 <div text-muted text-lg mt-4 v-after>Place à la démo de la plateforme.</div>
 
 <!--
-Ce qui reste : les dix vidéos, l'import sur Moodle quand la plateforme
-finale est prête, puis la relecture et le rapport anti-plagiat.
+[8:00 · 30 s]
 
-On passe sur fyc.rchrdkvcs.dev pour une démo rapide.
+Il reste trois choses à faire.
+
+[click] Produire les 10 vidéos restantes.
+
+[click] Importer le contenu sur Moodle.
+
+[click] Faire la relecture et passer l'anti-plagiat.
+
+[click] Merci. On passe à une démo rapide de la plateforme.
+
+[8:30 · fin, puis démo sur fyc.rchrdkvcs.dev]
 -->
