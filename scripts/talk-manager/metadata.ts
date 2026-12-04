@@ -1,5 +1,7 @@
 import type { Talk, TalkMetadata, TalkStatus, ValidationError } from './domain.ts'
+import { existsSync, readFileSync } from 'node:fs'
 import fs from 'node:fs/promises'
+import { resolve } from 'node:path'
 import fg from 'fast-glob'
 import { parse as parseYaml } from 'yaml'
 import { compareTalks, isValidDate, slugPattern, statuses } from './domain.ts'
@@ -124,6 +126,11 @@ export function validateTalks(talks: Talk[]) {
       errors.push({ talk: talk.slug, field: 'date', message: 'must be a valid YYYY-MM-DD date' })
     if (!statuses.includes(metadata.status as TalkStatus))
       errors.push({ talk: talk.slug, field: 'status', message: `must be one of ${statuses.join(', ')}` })
+
+    // Without the shared setup, a deployed Talk only syncs tabs of one browser.
+    const setupPath = resolve(talk.dir, 'setup', 'main.ts')
+    if (existsSync(talk.dir) && (!existsSync(setupPath) || !readFileSync(setupPath, 'utf-8').includes('shared/setup/main')))
+      errors.push({ talk: talk.slug, field: 'setup', message: 'setup/main.ts must re-export shared/setup/main' })
 
     if (metadata.slug) {
       slugs.set(metadata.slug, [
