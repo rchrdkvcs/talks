@@ -1,10 +1,240 @@
 @import '../../shared/style.css';
 
-.tight-table table {
-  font-size: 0.95rem;
+/* DA reprise de fyc-platform / fyc-video : blanc, encre, bleu, polices Geist et pixel, aucun arrondi. */
+
+@font-face {
+  font-family: 'Geist';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/geist-latin-400-normal.woff2') format('woff2');
 }
-.tight-table th,
-.tight-table td {
-  padding-top: 0.45rem;
-  padding-bottom: 0.45rem;
+@font-face {
+  font-family: 'Geist';
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/geist-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Geist';
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/geist-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Geist Mono';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/geist-mono-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Geist Mono';
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/geist-mono-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Geist Pixel';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/geist-pixel-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Doto';
+  font-weight: 800;
+  font-display: swap;
+  src: url('./fonts/doto-latin-800-normal.woff2') format('woff2');
+}
+
+:root {
+  --fyc-page: #ffffff;
+  --fyc-paper: #f5f7fa;
+  --fyc-ink: #0d1117;
+  --fyc-muted: #6b7380;
+  --fyc-rule: #d8dde5;
+  --fyc-accent: #2f6bff;
+  --fyc-accent-soft: #e6eeff;
+  --fyc-accent-text: #1a54db;
+  --fyc-code: #edf0f5;
+  --fyc-success: #1f9d55;
+  --fyc-term-muted: #8b949e;
+  --fyc-term-accent: #6e9bff;
+  --fyc-term-success: #3fb950;
+  --slidev-code-background: var(--fyc-paper) !important;
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+  --font-pixel: 'Geist Pixel', 'Geist Mono', monospace;
+  --font-dots: 'Doto', 'Geist Mono', monospace;
+}
+
+.light #slide-content,
+#slide-content {
+  background:
+    radial-gradient(circle, #0d111714 1px, transparent 1.2px) 0 0 / 32px 32px,
+    var(--fyc-page) !important;
+  color: var(--fyc-ink);
+}
+
+.slidev-layout {
+  color: var(--fyc-ink);
+  font-family: var(--font-sans);
+}
+
+.slidev-layout h1 {
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+.slidev-layout code,
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.slidev-layout :not(pre) > code {
+  color: var(--fyc-ink);
+  background: var(--fyc-code);
+  border: 0;
+  border-radius: 0;
+  padding: 0.08em 0.32em;
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--fyc-accent-soft);
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-dots {
+  font-family: var(--font-dots);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-muted {
+  color: var(--fyc-muted);
+}
+
+.text-accent {
+  color: var(--fyc-accent);
+}
+
+.text-success {
+  color: var(--fyc-success);
+}
+
+/* Petit libellé au-dessus d'un titre */
+.eyebrow {
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fyc-muted);
+}
+
+/* Coins en escalier, comme les surfaces pleines de la plateforme */
+.corners-pixel {
+  --step: 3px;
+  clip-path: polygon(
+    0 calc(var(--step) * 2),
+    var(--step) calc(var(--step) * 2),
+    var(--step) var(--step),
+    calc(var(--step) * 2) var(--step),
+    calc(var(--step) * 2) 0,
+    calc(100% - var(--step) * 2) 0,
+    calc(100% - var(--step) * 2) var(--step),
+    calc(100% - var(--step)) var(--step),
+    calc(100% - var(--step)) calc(var(--step) * 2),
+    100% calc(var(--step) * 2),
+    100% calc(100% - var(--step) * 2),
+    calc(100% - var(--step)) calc(100% - var(--step) * 2),
+    calc(100% - var(--step)) calc(100% - var(--step)),
+    calc(100% - var(--step) * 2) calc(100% - var(--step)),
+    calc(100% - var(--step) * 2) 100%,
+    calc(var(--step) * 2) 100%,
+    calc(var(--step) * 2) calc(100% - var(--step)),
+    var(--step) calc(100% - var(--step)),
+    var(--step) calc(100% - var(--step) * 2),
+    0 calc(100% - var(--step) * 2)
+  );
+}
+
+/* Chip : carrée, fond papier */
+.chip {
+  border-radius: 0;
+  background: var(--fyc-paper);
+  color: var(--fyc-ink);
+}
+
+.chip-accent {
+  background: var(--fyc-accent-soft);
+  color: var(--fyc-accent-text);
+}
+
+/* Cadre bordé (pas de clip-path : il couperait la bordure) */
+.panel {
+  border: 1px solid var(--fyc-rule);
+  background: var(--fyc-page);
+}
+
+.panel-paper {
+  border: 1px solid var(--fyc-rule);
+  background: var(--fyc-paper);
+}
+
+/* Barre de progression en blocs de 6 px */
+.bar {
+  height: 0.6rem;
+  background: var(--fyc-rule);
+  mask-image: repeating-linear-gradient(to right, #000 0 6px, transparent 6px 8px);
+}
+
+.bar > div {
+  height: 100%;
+  background: var(--fyc-accent);
+}
+
+.bar-lg {
+  height: 1rem;
+  mask-image: repeating-linear-gradient(to right, #000 0 10px, transparent 10px 13px);
+}
+
+/* Terminal sombre de l'accueil de la plateforme */
+.term {
+  background: var(--fyc-ink);
+  color: var(--fyc-page);
+  font-family: var(--font-mono);
+}
+
+.term-muted {
+  color: var(--fyc-term-muted);
+}
+
+.term-accent {
+  color: var(--fyc-term-accent);
+}
+
+.term-success {
+  color: var(--fyc-term-success);
+}
+
+/* Capture d'écran de la plateforme */
+.shot {
+  border: 1px solid var(--fyc-rule);
+  box-shadow: 8px 8px 0 var(--fyc-paper);
+}
+
+/* Séparateur de section : mot en pixel au lieu du serif partagé */
+.module-word {
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.text-ink {
+  color: var(--fyc-ink);
 }

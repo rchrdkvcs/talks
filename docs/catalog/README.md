@@ -2,7 +2,7 @@
 
 Generated from Talk Metadata. Run `pnpm sync` to refresh.
 
-## Déployer une API à différentes échelles : point à 50 %
+## Déployer une API à différentes échelles : point d'avancement
 
 - Slug: fyc-seance-3
 - Status: draft
@@ -13,7 +13,7 @@ Generated from Talk Metadata. Run `pnpm sync` to refresh.
 - Slides: /fyc-seance-3/
 - PDF: /artifacts/fyc-seance-3.pdf
 
-Point d'étape à mi-parcours du cours FYC : plan V2, modules 1 et 2 livrés sur Moodle, évaluations, fabrication des vidéos et suite jusqu'à la soutenance.
+Point d'avancement du cours FYC : découpage des modules, contenu écrit et QCM terminés, TP versionnés par tag, vidéos des modules 1 et 2, et la plateforme d'attente fyc.rchrdkvcs.dev.
 
 ## Openlink: own your links
 

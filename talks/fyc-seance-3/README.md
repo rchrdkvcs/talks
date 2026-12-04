@@ -1,6 +1,6 @@
-# Déployer une API à différentes échelles : point à 50 %
+# Déployer une API à différentes échelles : point d'avancement
 
-Point d'étape à mi-parcours du cours FYC : plan V2, modules 1 et 2 livrés sur Moodle, évaluations, fabrication des vidéos et suite jusqu'à la soutenance.
+Point d'avancement du cours FYC : découpage des modules, contenu écrit et QCM terminés, TP versionnés par tag, vidéos des modules 1 et 2, et la plateforme d'attente fyc.rchrdkvcs.dev.
 
 ## Metadata
 
@@ -9,7 +9,7 @@ Point d'étape à mi-parcours du cours FYC : plan V2, modules 1 et 2 livrés sur
 - Date: 2026-12-04
 - Language: fr
 - Event: FYC · Séance 3
-- Duration: 15min
+- Duration: 10min
 - Tags: cloud, formation, infrastructure, web
 
 ## Links
