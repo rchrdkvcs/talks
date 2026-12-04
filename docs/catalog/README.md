@@ -5,7 +5,7 @@ Generated from Talk Metadata. Run `pnpm sync` to refresh.
 ## Déployer une API à différentes échelles : point d'avancement
 
 - Slug: fyc-seance-3
-- Status: draft
+- Status: ready
 - Date: 2026-12-04
 - Language: fr
 - Event: FYC · Séance 3

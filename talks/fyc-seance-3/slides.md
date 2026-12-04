@@ -6,7 +6,7 @@ event: FYC · Séance 3
 date: 2026-12-04
 lang: fr
 description: "Point d'avancement du cours FYC : découpage des modules, contenu écrit et QCM terminés, TP versionnés par tag, vidéos des modules 1 et 2, et la plateforme d'attente fyc.rchrdkvcs.dev."
-status: draft
+status: ready
 tags:
   - cloud
   - formation

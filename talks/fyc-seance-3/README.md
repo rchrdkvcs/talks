@@ -5,7 +5,7 @@ Point d'avancement du cours FYC : découpage des modules, contenu écrit et QCM 
 ## Metadata
 
 - Slug: fyc-seance-3
-- Status: draft
+- Status: ready
 - Date: 2026-12-04
 - Language: fr
 - Event: FYC · Séance 3
