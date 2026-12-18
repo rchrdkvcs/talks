@@ -3,6 +3,7 @@ import { resolve } from 'node:path'
 import { parseCommandArgs } from './args.ts'
 import { generateCatalog, generateWebIndex, talkReadme } from './catalog.ts'
 import { createTalk } from './create-talk.ts'
+import { generateHostingConfig } from './hosting.ts'
 import { discoverTalks, loadValidTalks, validateTalks, validationFailure } from './metadata.ts'
 import { distDir } from './paths.ts'
 import { labelTalk, pickTalk, selectAuthoringTalks, selectPublicTalks } from './policy.ts'
@@ -24,6 +25,7 @@ export async function buildCommand(args: string[]) {
     const talk = await pickTalk(talks, options)
     await buildTalk(talk)
     await exportTalk(talk)
+    await generateHostingConfig(talks)
     return
   }
 
@@ -35,6 +37,8 @@ export async function buildCommand(args: string[]) {
     await buildTalk(talk)
     await exportTalk(talk)
   }
+
+  await generateHostingConfig(talks)
 }
 
 export async function exportCommand(args: string[]) {

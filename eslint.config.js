@@ -2,13 +2,14 @@ import antfu from '@antfu/eslint-config'
 
 export default antfu({
   vue: true,
-  pnpm: true,
   formatters: {
     css: true,
   },
   ignores: [
     '**/dist/**',
     '**/*-export/**',
+    // Workflow généré par Azure, gardé tel quel.
+    '.github/workflows/azure-static-web-apps-*.yml',
   ],
 }, {
   // Slidev decks: un H1 par slide est la norme du design language (docs/adr/0003).

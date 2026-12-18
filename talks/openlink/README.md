@@ -21,7 +21,7 @@ Investor pitch for Openlink, a self-hosted short link and QR code platform, with
 ## Commands
 
 ```bash
-pnpm dev -- openlink
-pnpm build -- openlink
-pnpm export -- openlink
+npm run dev -- openlink
+npm run build -- openlink
+npm run export -- openlink
 ```

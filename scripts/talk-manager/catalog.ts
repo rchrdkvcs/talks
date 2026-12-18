@@ -81,7 +81,7 @@ export function talkReadme(talk: Talk) {
       lines.push(`- ${label}: ${url}`)
   }
 
-  lines.push('', '## Commands', '', '```bash', `pnpm dev -- ${item.slug}`, `pnpm build -- ${item.slug}`, `pnpm export -- ${item.slug}`, '```', '')
+  lines.push('', '## Commands', '', '```bash', `npm run dev -- ${item.slug}`, `npm run build -- ${item.slug}`, `npm run export -- ${item.slug}`, '```', '')
 
   return lines.join('\n')
 }
@@ -90,7 +90,7 @@ function catalogMarkdown(items: CatalogTalk[]) {
   const lines = [
     '# Talk Catalog',
     '',
-    'Generated from Talk Metadata. Run `pnpm sync` to refresh.',
+    'Generated from Talk Metadata. Run `npm run sync` to refresh.',
     '',
   ]
 

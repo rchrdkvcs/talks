@@ -20,7 +20,7 @@ Présentation synthétique du parcours, de l'équipe et du fil rouge demo-fyc-ap
 ## Commands
 
 ```bash
-pnpm dev -- fyc
-pnpm build -- fyc
-pnpm export -- fyc
+npm run dev -- fyc
+npm run build -- fyc
+npm run export -- fyc
 ```

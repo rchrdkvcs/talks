@@ -21,7 +21,7 @@ Point d'avancement du cours FYC : découpage des modules, contenu écrit et QCM 
 ## Commands
 
 ```bash
-pnpm dev -- fyc-seance-3
-pnpm build -- fyc-seance-3
-pnpm export -- fyc-seance-3
+npm run dev -- fyc-seance-3
+npm run build -- fyc-seance-3
+npm run export -- fyc-seance-3
 ```

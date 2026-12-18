@@ -3,26 +3,20 @@
   "configurations": [
     {
       "name": "fyc-slides",
-      "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--dir", "talks/fyc", "exec", "slidev", "--port", "3031"],
+      "runtimeExecutable": "node_modules/.bin/slidev",
+      "runtimeArgs": ["talks/fyc/slides.md", "--port", "3031"],
       "port": 3031
     },
     {
       "name": "fyc-validation-slides",
-      "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--dir", "talks/fyc-validation", "exec", "slidev", "--port", "3033"],
+      "runtimeExecutable": "node_modules/.bin/slidev",
+      "runtimeArgs": ["talks/fyc-validation/slides.md", "--port", "3033"],
       "port": 3033
     },
     {
-      "name": "wrangler-dist",
-      "runtimeExecutable": "npx",
-      "runtimeArgs": ["wrangler", "dev", "--port", "8788"],
-      "port": 8788
-    },
-    {
       "name": "example-talk-slides",
-      "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--dir", "talks/example-talk", "exec", "slidev", "--port", "3032"],
+      "runtimeExecutable": "node_modules/.bin/slidev",
+      "runtimeArgs": ["talks/example-talk/slides.md", "--port", "3032"],
       "port": 3032
     }
   ]

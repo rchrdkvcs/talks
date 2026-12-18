@@ -1,6 +1,6 @@
 # Talk Catalog
 
-Generated from Talk Metadata. Run `pnpm sync` to refresh.
+Generated from Talk Metadata. Run `npm run sync` to refresh.
 
 ## Déployer une API à différentes échelles : point d'avancement
 

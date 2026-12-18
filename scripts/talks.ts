@@ -15,15 +15,15 @@ function printHelp() {
   console.log(`Talk Manager
 
 Usage:
-  pnpm talks [--public]
-  pnpm validate
-  pnpm sync [--public]
-  pnpm catalog [--public]
-  pnpm dev [slug] [--no-open] [-y]
-  pnpm build [slug]
-  pnpm export [slug] [-y]
-  pnpm publish
-  pnpm new [slug] --title <title> --date <YYYY-MM-DD> [--template minimal|conference|workshop|internal]
+  npm run talks -- [--public]
+  npm run validate
+  npm run sync -- [--public]
+  npm run catalog -- [--public]
+  npm run dev -- [slug] [--no-open] [-y]
+  npm run build -- [slug]
+  npm run export -- [slug] [-y]
+  npm run publish
+  npm run new -- [slug] --title <title> --date <YYYY-MM-DD> [--template minimal|conference|workshop|internal]
 
 Commands:
   list       List Talks sorted by date

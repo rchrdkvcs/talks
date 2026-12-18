@@ -20,7 +20,7 @@ Pitch de validation du sujet de la formation Ingénierie des Infrastructures Web
 ## Commands
 
 ```bash
-pnpm dev -- fyc-validation
-pnpm build -- fyc-validation
-pnpm export -- fyc-validation
+npm run dev -- fyc-validation
+npm run build -- fyc-validation
+npm run export -- fyc-validation
 ```

@@ -8,9 +8,7 @@ const slug = basename(cwd)
 const base = talkPublicBase(slug)
 const out = talkBuildOutput(slug)
 
-await x('pnpm', [
-  'exec',
-  'slidev',
+await x('slidev', [
   'build',
   '--base',
   base,

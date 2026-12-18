@@ -19,7 +19,7 @@ Deck de reference montrant plusieurs types de slides, contenus, medias et visual
 ## Commands
 
 ```bash
-pnpm dev -- example-talk
-pnpm build -- example-talk
-pnpm export -- example-talk
+npm run dev -- example-talk
+npm run build -- example-talk
+npm run export -- example-talk
 ```

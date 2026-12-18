@@ -20,7 +20,7 @@ Architecture technique d’un webmail interne construit avec Symfony, Twig, Doct
 ## Commands
 
 ```bash
-pnpm dev -- losyma
-pnpm build -- losyma
-pnpm export -- losyma
+npm run dev -- losyma
+npm run build -- losyma
+npm run export -- losyma
 ```

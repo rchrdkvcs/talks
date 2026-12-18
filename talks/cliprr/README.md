@@ -21,7 +21,7 @@ L'application Flutter qui transforme la revue de centaines de clips Twitch en un
 ## Commands
 
 ```bash
-pnpm dev -- cliprr
-pnpm build -- cliprr
-pnpm export -- cliprr
+npm run dev -- cliprr
+npm run build -- cliprr
+npm run export -- cliprr
 ```
